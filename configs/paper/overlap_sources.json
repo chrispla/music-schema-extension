@@ -1,0 +1,736 @@
+{
+  "rule": "confirmed training video IDs OR exact normalized artist/title; no fuzzy matching",
+  "sources": [
+    {
+      "source": "af3-audioskills-fma",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/nvidia/AudioSkills",
+      "revision": "b5e463fed7bd1e28859747669deb59277ad7a46c",
+      "subset": "train",
+      "completeness": "partial",
+      "youtube_ids_from_stems": false
+    },
+    {
+      "source": "af3-audioskills-magnatagatune",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/nvidia/AudioSkills",
+      "revision": "b5e463fed7bd1e28859747669deb59277ad7a46c",
+      "subset": "train",
+      "completeness": "complete",
+      "youtube_ids_from_stems": false
+    },
+    {
+      "source": "af3-audioskills-msd",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/nvidia/AudioSkills",
+      "revision": "b5e463fed7bd1e28859747669deb59277ad7a46c",
+      "subset": "train",
+      "completeness": "partial",
+      "youtube_ids_from_stems": false
+    },
+    {
+      "source": "af3-audioskills-musicbench",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/nvidia/AudioSkills",
+      "revision": "b5e463fed7bd1e28859747669deb59277ad7a46c",
+      "subset": "train",
+      "completeness": "complete",
+      "youtube_ids_from_stems": true
+    },
+    {
+      "source": "af3-af-think-public",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/nvidia/AF-Think",
+      "revision": "1cd1e83644d740eb25b0036a856649cafa139060",
+      "subset": "train",
+      "completeness": "complete",
+      "youtube_ids_from_stems": true
+    },
+    {
+      "source": "music-flamingo-mf-skills",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/nvidia/MF-Skills",
+      "revision": "cbc4b4a",
+      "subset": "train",
+      "completeness": "unknown",
+      "youtube_ids_from_stems": true
+    },
+    {
+      "source": "music4all",
+      "model": "mf",
+      "url": "https://sites.google.com/view/contact4music4all",
+      "revision": "file digest listed below",
+      "subset": "all",
+      "artist_field": "artist",
+      "title_field": "song",
+      "delimiter": "\\t"
+    },
+    {
+      "source": "lp_musiccaps_msd",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/seungheondoh/LP-MusicCaps-MSD",
+      "revision": "file digests listed below",
+      "subset": "train",
+      "artist_field": "artist_name",
+      "title_field": "title"
+    },
+    {
+      "source": "lp_musiccaps_mtt",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/seungheondoh/LP-MusicCaps-MTT",
+      "revision": "file digests listed below",
+      "subset": "train",
+      "artist_field": "artist_name",
+      "title_field": "title"
+    },
+    {
+      "source": "gigaspeech_l",
+      "model": "mf",
+      "url": "https://huggingface.co/datasets/speechcolab/gigaspeech",
+      "revision": "XS+S+M+L metadata; excludes XL/dev/test",
+      "subset": "train",
+      "title_field": "title",
+      "url_field": "url"
+    },
+    {
+      "source": "general_clap_training_views",
+      "model": "clap",
+      "url": "https://github.com/LAION-AI/audio-dataset/tree/main/laion-audio-630k",
+      "revision": "public-release-2022-11-05",
+      "subset": "train",
+      "artist_fields": [
+        "artist",
+        "artist_name",
+        "performer"
+      ],
+      "title_fields": [
+        "title",
+        "track",
+        "track_name",
+        "song",
+        "song_name"
+      ],
+      "limitations": "Recover released AudioSet unbalanced/balanced train, Freesound train, FSD50K train, Epidemic, Audiostock, Clotho development, AudioCaps train, WavText5K, MACS full-release proxy. Never infer artist from uploader/creator. See original digests."
+    },
+    {
+      "source": "audioset",
+      "model": "clap",
+      "url": "https://research.google.com/audioset/download.html",
+      "revision": "audioset-v1",
+      "subset": "train",
+      "youtube_id_field": "YTID"
+    }
+  ],
+  "original_metadata_sha256": {
+    "freesound_train.csv": "30ef4d7b3f96d8c6a5c76005cdcb2b8d0b32c838f987c67803e3a637aeb73b67",
+    "audioset_unbalanced_train.csv": "fbdd29eb4c96811b92abbfb8900dc5e8dfaaa6f955f0bb1d50435105e2229cc8",
+    "epidemic_sound_effects.csv": "b337a433c67d378e5886a2a599bf3adbcf5852d202ca8106e6e6cb8c7f47e98f",
+    "audiostock.csv": "5b3d660ffcc7fd1d0320e0749e954516d8970b94559d2b61ef327161c299524b",
+    "clotho-clotho_metadata_development.csv": "b054a8d9d0f88436e7cf6341c82a70e9e975c3b3ddd560d9b04f2cd5fdc75949",
+    "fsd50k_train.csv": "f98c5b4944bb0cf60e5fa8dc7ba7f0dcd44263430f2086f6b57819e7fc995c41",
+    "audiocaps_train.csv": "c0c5223db682b3bf724ce7e7ce58d5b36929f74572e8526a7211f92d2eef7c8e",
+    "WavText5K.csv": "a1ebe32c6e97aeb27a99bf5fb79a155c3f4a1924f56a9d0e9e37706e4f553b5d",
+    "audioset_balanced_train.csv": "44f7aaeaab1b58631da19b25ac9ec481b874dc2a80de154304d0f812023abb86",
+    "macs-MACS.yaml": "eabd6ba36abf52a1c3034b96208729346022d7283db583681997729203f44329",
+    "music4all/id_information.csv": "11b7638e54c6f1bbb69746a087dcc62622cc9f04a7d3de13e98ffd073685be59",
+    "lp_musiccaps_msd/train-00000-of-00002-557f11f5f8c72ffa.parquet": "c4e3fd8cc0e8a62d26fbf0016e20394ec681fa27111614995e93b2267955d37a",
+    "lp_musiccaps_msd/train-00001-of-00002-841359b23dd9a178.parquet": "a9dd45c74874267c26636f5ec7f7e25415bd3e1d70d170b85661d0a7008bfd54",
+    "lp_musiccaps_mtt/train-00000-of-00001-28dbf9154d6d526d.parquet": "1a1495326529ec4204643b1d640861ca7e22161d2c32b9d83e03a52ca20f8d45"
+  },
+  "restrictions": "No metadata corpora shipped. Source terms apply independently of code license. Missing or unrecoverable metadata is a coverage limitation, never proof of absence.",
+  "recording_metadata": [
+    {
+      "source": "AudioSet",
+      "file": "AudioSet.jsonl",
+      "sha256": "addf476655a0f6a2fdfb5fc0d1383c7da88dc09c6ff514679fb3f9fe9c0f67bd",
+      "rows": 55884
+    },
+    {
+      "source": "AudioSet",
+      "file": "AudioSet_SL.jsonl",
+      "sha256": "d4a59f4fb8b357346e2f65ec4d9eb8f4cae062ae0c8dcff06447b05ce0e78a5e",
+      "rows": 946
+    },
+    {
+      "source": "AudioSet",
+      "file": "balanced_train_segments.csv",
+      "sha256": "3b83e5ff9ed72cfda37d4e36ce08250e107c1ea70f109f6ab6668ac200db5e94",
+      "rows": 22163
+    },
+    {
+      "source": "AudioSet",
+      "file": "unbalanced_train_segments.csv",
+      "sha256": "bb2dfd5e4f1ced39db9480633c510f813d7899f4b7472aa83a411b4a43a12698",
+      "rows": 2041792
+    },
+    {
+      "source": "MACS",
+      "file": "MACS.jsonl",
+      "sha256": "f6405f8f71b72dffd43c84e1e6f8680e5b58a8e432bfa357c34d0e1722046ec6",
+      "rows": 57
+    },
+    {
+      "source": "SoundDescs",
+      "file": "SoundDescs.jsonl",
+      "sha256": "ae34fee46c3a03dcbaa7904d7ba8fca1ab92c553df23a58746638d45539e5bb6",
+      "rows": 115
+    },
+    {
+      "source": "Clotho-v2",
+      "file": "Clotho-v2.jsonl",
+      "sha256": "2c09bfcffa8cb20b2627e0ec8861ba2beeb6dfecef6b6997259133936ee45534",
+      "rows": 31
+    },
+    {
+      "source": "WavText5K",
+      "file": "WavText5K.jsonl",
+      "sha256": "99feeeedb1f0b883dcfb84e7c9a70576a999c8d8a4bbaa034064cc82e8b64ef6",
+      "rows": 2
+    },
+    {
+      "source": "AudioSet",
+      "file": "AudioSet.jsonl",
+      "sha256": "addf476655a0f6a2fdfb5fc0d1383c7da88dc09c6ff514679fb3f9fe9c0f67bd",
+      "rows": 55884
+    },
+    {
+      "source": "AudioSet",
+      "file": "AudioSet_SL.jsonl",
+      "sha256": "d4a59f4fb8b357346e2f65ec4d9eb8f4cae062ae0c8dcff06447b05ce0e78a5e",
+      "rows": 946
+    },
+    {
+      "source": "AudioSet",
+      "file": "balanced_train_segments.csv",
+      "sha256": "3b83e5ff9ed72cfda37d4e36ce08250e107c1ea70f109f6ab6668ac200db5e94",
+      "rows": 22163
+    },
+    {
+      "source": "AudioSet",
+      "file": "unbalanced_train_segments.csv",
+      "sha256": "bb2dfd5e4f1ced39db9480633c510f813d7899f4b7472aa83a411b4a43a12698",
+      "rows": 2041792
+    },
+    {
+      "source": "YouTube-8M",
+      "file": "YouTube8M.jsonl",
+      "sha256": "69b3c66cdfaa1181dec51380179ffb289d55b4ca986baa4fa723e9f7096df386",
+      "rows": 306214
+    },
+    {
+      "source": "FSD50K",
+      "file": "FSD50k.jsonl",
+      "sha256": "a81709fbcf17aba48bc9ba06b7b68764a004f238a159c91bcf914b82aece9922",
+      "rows": 98
+    },
+    {
+      "source": "CochlScene",
+      "file": "CochlScene.jsonl",
+      "sha256": "bfc5bf865be09cfb6cc68c0308485175a916f8ed9f7318896f03317d14770c71",
+      "rows": 706
+    },
+    {
+      "source": "MusicQA",
+      "file": "eval.jsonl",
+      "sha256": "734546a4ec6e370b0180aa02f672ec3e2598b4b05ca7f3f536576b68251fde94",
+      "rows": 5040
+    },
+    {
+      "source": "MusicQA",
+      "file": "pretrain.jsonl",
+      "sha256": "d4a0452269ec03aafb9f60ae11ab335aed175030cf446e89ebe5592ab75032e1",
+      "rows": 42867
+    },
+    {
+      "source": "MusicQA",
+      "file": "train.jsonl",
+      "sha256": "133aac5d8b20f1858d22df9b8e38b88d9365343deffd168531acf6ce5439b161",
+      "rows": 70011
+    },
+    {
+      "source": "MusicAVQA",
+      "file": "test.jsonl",
+      "sha256": "2139470ffe7bb91a8d724c5d965dc780c807e5a287e8e890064a92a5d48614b4",
+      "rows": 1611
+    },
+    {
+      "source": "MusicAVQA",
+      "file": "train.jsonl",
+      "sha256": "0e0c306bd99b333d248cf79858c5c5e3dbe088b276125ea52570f8e620957460",
+      "rows": 5633
+    },
+    {
+      "source": "MusicAVQA",
+      "file": "val.jsonl",
+      "sha256": "c09d4a54f104d28c4fcbdbaf218cde65aef03659b632b7ace23e655d1037f975",
+      "rows": 806
+    },
+    {
+      "source": "MusicBench",
+      "file": "train.jsonl",
+      "sha256": "9d4945127212f870f14a1f5e6a8ce675c07df3048fc925116c2547877ed20b7d",
+      "rows": 20961
+    },
+    {
+      "source": "MusicBench",
+      "file": "train.jsonl",
+      "sha256": "a475d2f203c6ba4f647dff38652d5d75333c8bb7f746e3a652c0abe69192b765",
+      "rows": 618056
+    },
+    {
+      "source": "MusicBench",
+      "file": "yourmt3.jsonl",
+      "sha256": "845f56ba17f73ccc178280bdd9dd00051e32126747fd6e2312a824d768f0345b",
+      "rows": 145799
+    },
+    {
+      "source": "Mu-LLaMA",
+      "file": "eval.jsonl",
+      "sha256": "734546a4ec6e370b0180aa02f672ec3e2598b4b05ca7f3f536576b68251fde94",
+      "rows": 5040
+    },
+    {
+      "source": "Mu-LLaMA",
+      "file": "pretrain.jsonl",
+      "sha256": "d4a0452269ec03aafb9f60ae11ab335aed175030cf446e89ebe5592ab75032e1",
+      "rows": 42867
+    },
+    {
+      "source": "Mu-LLaMA",
+      "file": "train.jsonl",
+      "sha256": "133aac5d8b20f1858d22df9b8e38b88d9365343deffd168531acf6ce5439b161",
+      "rows": 70011
+    },
+    {
+      "source": "NSynth",
+      "file": "train.jsonl",
+      "sha256": "c72d05d2523969fa50b6cc9dffe0642e4c13a8ad336389721261d03a5ec99151",
+      "rows": 289205
+    },
+    {
+      "source": "FMA",
+      "file": "train.jsonl",
+      "sha256": "05b0ecbc804963ccc16702959180e9faeb1c52b30b7d6625045cf10d66a10c2f",
+      "rows": 1547577
+    },
+    {
+      "source": "FMA",
+      "file": "yourmt3.jsonl",
+      "sha256": "984d1e66616e7fadfc25dd2b02287f1b056f03df677fc51b975245712db79cee",
+      "rows": 106554
+    },
+    {
+      "source": "FMA",
+      "file": "FMA.jsonl",
+      "sha256": "7693f7c4d98bd47ab30af81a1a046bfcc1b25cee8c36009e773fecc465888524",
+      "rows": 616
+    },
+    {
+      "source": "MUSDB-HQ",
+      "file": "train.jsonl",
+      "sha256": "3c18d92a7595191f33c60c26cccfbb3853e6972bb9f2b7155b1a18da0efe2bbf",
+      "rows": 8940
+    },
+    {
+      "source": "Million Song Dataset",
+      "file": "train.jsonl",
+      "sha256": "9930c7d326ac68555e832f38c68cec44244a7c1424e3afa295e2af9ac8b2ebc7",
+      "rows": 1382014
+    },
+    {
+      "source": "Million Song Dataset",
+      "file": "MSD.jsonl",
+      "sha256": "830bf913cb1a395a28a3cbb20ef9ee6db09e1ebcf2424760b3c158be164fc183",
+      "rows": 20082
+    },
+    {
+      "source": "MELD",
+      "file": "MELD.jsonl",
+      "sha256": "15fd610a4620294689a506b597fffbdad5860b18524efe7231d1d85b3c34fa48",
+      "rows": 920
+    },
+    {
+      "source": "LibriSpeech",
+      "file": "LibriSpeech.jsonl",
+      "sha256": "160b57f0a17e72529315b2447f3d1a93c112645afe8963522cfce58265312b30",
+      "rows": 495
+    },
+    {
+      "source": "VoxPopuli",
+      "file": "VoxPopuli.jsonl",
+      "sha256": "9593a8b661ffd21c32611df174425ce43c2ca255d90d26b5acee0642c61672df",
+      "rows": 1305
+    },
+    {
+      "source": "Switchboard",
+      "file": "Switchboard.jsonl",
+      "sha256": "f81d8bcce2ea2811d9bf777061c25f0c5c26ba4e307de1c83197c934ad684bdf",
+      "rows": 578
+    },
+    {
+      "source": "AudioSkills-XL",
+      "file": "train.jsonl",
+      "sha256": "05b0ecbc804963ccc16702959180e9faeb1c52b30b7d6625045cf10d66a10c2f",
+      "rows": 1547577
+    },
+    {
+      "source": "AudioSkills-XL",
+      "file": "yourmt3.jsonl",
+      "sha256": "984d1e66616e7fadfc25dd2b02287f1b056f03df677fc51b975245712db79cee",
+      "rows": 106554
+    },
+    {
+      "source": "AudioSkills-XL",
+      "file": "train.jsonl",
+      "sha256": "55cc8fd2cd3495878a62a1c973b70e11045bcf59de528f752760731ca558961d",
+      "rows": 364760
+    },
+    {
+      "source": "AudioSkills-XL",
+      "file": "yourmt3.jsonl",
+      "sha256": "e79f901c687d526f7f2506e972a6a6175ccdae7272407bea1ac45fc775d7ea14",
+      "rows": 17171
+    },
+    {
+      "source": "AudioSkills-XL",
+      "file": "train.jsonl",
+      "sha256": "9930c7d326ac68555e832f38c68cec44244a7c1424e3afa295e2af9ac8b2ebc7",
+      "rows": 1382014
+    },
+    {
+      "source": "AudioSkills-XL",
+      "file": "train.jsonl",
+      "sha256": "9d4945127212f870f14a1f5e6a8ce675c07df3048fc925116c2547877ed20b7d",
+      "rows": 20961
+    },
+    {
+      "source": "AF-Think",
+      "file": "AudioSet.jsonl",
+      "sha256": "addf476655a0f6a2fdfb5fc0d1383c7da88dc09c6ff514679fb3f9fe9c0f67bd",
+      "rows": 55884
+    },
+    {
+      "source": "AF-Think",
+      "file": "AudioSet_SL.jsonl",
+      "sha256": "d4a59f4fb8b357346e2f65ec4d9eb8f4cae062ae0c8dcff06447b05ce0e78a5e",
+      "rows": 946
+    },
+    {
+      "source": "AF-Think",
+      "file": "BBC_Sound_Effects.jsonl",
+      "sha256": "ec7ca1e5a5f261fb6a94ccc57f4fe9d546377e21f2176a5c6e13c654e4a7c6c9",
+      "rows": 67
+    },
+    {
+      "source": "AF-Think",
+      "file": "Clotho-v2.jsonl",
+      "sha256": "2c09bfcffa8cb20b2627e0ec8861ba2beeb6dfecef6b6997259133936ee45534",
+      "rows": 31
+    },
+    {
+      "source": "AF-Think",
+      "file": "CochlScene.jsonl",
+      "sha256": "bfc5bf865be09cfb6cc68c0308485175a916f8ed9f7318896f03317d14770c71",
+      "rows": 706
+    },
+    {
+      "source": "AF-Think",
+      "file": "DailyTalk.jsonl",
+      "sha256": "285520d996c49a074a6c74ea4b64d75ad96f63bcb3df63680e2a9057ed9e19d1",
+      "rows": 1282
+    },
+    {
+      "source": "AF-Think",
+      "file": "ESC-50.jsonl",
+      "sha256": "8b36a8dc2f32018ad90777e521cf86fc7cd878180045e8d6e90c4d46d78dbd8f",
+      "rows": 2
+    },
+    {
+      "source": "AF-Think",
+      "file": "Europarl.jsonl",
+      "sha256": "35e01fc460988fd68c8c20e4a26f2bc09b747ea28ace2d355e909fc50095f52a",
+      "rows": 1246
+    },
+    {
+      "source": "AF-Think",
+      "file": "FMA.jsonl",
+      "sha256": "7693f7c4d98bd47ab30af81a1a046bfcc1b25cee8c36009e773fecc465888524",
+      "rows": 616
+    },
+    {
+      "source": "AF-Think",
+      "file": "FSD50k.jsonl",
+      "sha256": "a81709fbcf17aba48bc9ba06b7b68764a004f238a159c91bcf914b82aece9922",
+      "rows": 98
+    },
+    {
+      "source": "AF-Think",
+      "file": "Fisher.jsonl",
+      "sha256": "3d7774210769d1d667033599a33fb6b7c2d7abef01fa97bd31b52b1dc3466a21",
+      "rows": 1007
+    },
+    {
+      "source": "AF-Think",
+      "file": "Freesound.jsonl",
+      "sha256": "c85dc307f81caa6dfb3461c27e7863cff69a7fdc42697c651dd6abe22c1bb363",
+      "rows": 1943
+    },
+    {
+      "source": "AF-Think",
+      "file": "GTZAN.jsonl",
+      "sha256": "ed76b55ce86a43e71a478c0ff54de4a9cff046a5f5ff14b0664d87e4135050a9",
+      "rows": 1
+    },
+    {
+      "source": "AF-Think",
+      "file": "IEMOCAP.jsonl",
+      "sha256": "8568544ee679319ebf2b1ccd3cee0a0e34faca6fe8fa8d3a8ca960aa8aefcb25",
+      "rows": 146
+    },
+    {
+      "source": "AF-Think",
+      "file": "LibriSpeech.jsonl",
+      "sha256": "160b57f0a17e72529315b2447f3d1a93c112645afe8963522cfce58265312b30",
+      "rows": 495
+    },
+    {
+      "source": "AF-Think",
+      "file": "MACS.jsonl",
+      "sha256": "f6405f8f71b72dffd43c84e1e6f8680e5b58a8e432bfa357c34d0e1722046ec6",
+      "rows": 57
+    },
+    {
+      "source": "AF-Think",
+      "file": "MELD.jsonl",
+      "sha256": "15fd610a4620294689a506b597fffbdad5860b18524efe7231d1d85b3c34fa48",
+      "rows": 920
+    },
+    {
+      "source": "AF-Think",
+      "file": "MSD.jsonl",
+      "sha256": "830bf913cb1a395a28a3cbb20ef9ee6db09e1ebcf2424760b3c158be164fc183",
+      "rows": 20082
+    },
+    {
+      "source": "AF-Think",
+      "file": "MagnaTagATune.jsonl",
+      "sha256": "cbecc36cb07fd5a2353c7b2681aeede4f93513362580246ceff147e13952120a",
+      "rows": 238
+    },
+    {
+      "source": "AF-Think",
+      "file": "Medley-Pitch-DB.jsonl",
+      "sha256": "a59e0eea39e0e5b7474be07ce97f56906abe727cc2646aa512815bbebc610312",
+      "rows": 2
+    },
+    {
+      "source": "AF-Think",
+      "file": "Medley-solos-DB.jsonl",
+      "sha256": "b35efaddf2a87290df72e3927802b08a172519e0048617311a62d1f57f60f027",
+      "rows": 1
+    },
+    {
+      "source": "AF-Think",
+      "file": "MultiDialog.jsonl",
+      "sha256": "9500fe24db12df270668ea8de5345afe0c27ef8ada99520e0f4041dc3d26c088",
+      "rows": 1643
+    },
+    {
+      "source": "AF-Think",
+      "file": "MusicCaps.jsonl",
+      "sha256": "5261f1f9cd063db98a1cb865aaf02d6be8b8d1b229becc77846efee9814a114b",
+      "rows": 36
+    },
+    {
+      "source": "AF-Think",
+      "file": "SONNISS.jsonl",
+      "sha256": "cf7d24adaca1350d4754dcb4dd103eb28d11b7bbe64d57c719606bea90cb4c39",
+      "rows": 4
+    },
+    {
+      "source": "AF-Think",
+      "file": "SoundDescs.jsonl",
+      "sha256": "ae34fee46c3a03dcbaa7904d7ba8fca1ab92c553df23a58746638d45539e5bb6",
+      "rows": 115
+    },
+    {
+      "source": "AF-Think",
+      "file": "Switchboard.jsonl",
+      "sha256": "f81d8bcce2ea2811d9bf777061c25f0c5c26ba4e307de1c83197c934ad684bdf",
+      "rows": 578
+    },
+    {
+      "source": "AF-Think",
+      "file": "TUT_Urban.jsonl",
+      "sha256": "e5527d8e7591cecb0a20dc51ac602891b72a49d6330581d2c0c65bddf017a4cb",
+      "rows": 46
+    },
+    {
+      "source": "AF-Think",
+      "file": "UrbanSound8K.jsonl",
+      "sha256": "1ff9453065a35cc4d707a580e6c33129e80073f1479c044460420996b0097a49",
+      "rows": 52
+    },
+    {
+      "source": "AF-Think",
+      "file": "VGG.jsonl",
+      "sha256": "a504c716b73589aa954f07509ea05802c63d361eecfc1bbc466a0a2adf34112f",
+      "rows": 2278
+    },
+    {
+      "source": "AF-Think",
+      "file": "VoxPopuli.jsonl",
+      "sha256": "9593a8b661ffd21c32611df174425ce43c2ca255d90d26b5acee0642c61672df",
+      "rows": 1305
+    },
+    {
+      "source": "AF-Think",
+      "file": "WavText5K.jsonl",
+      "sha256": "99feeeedb1f0b883dcfb84e7c9a70576a999c8d8a4bbaa034064cc82e8b64ef6",
+      "rows": 2
+    },
+    {
+      "source": "AF-Think",
+      "file": "YouTube8M.jsonl",
+      "sha256": "69b3c66cdfaa1181dec51380179ffb289d55b4ca986baa4fa723e9f7096df386",
+      "rows": 306214
+    },
+    {
+      "source": "MusicCaps",
+      "file": "MusicCaps.jsonl",
+      "sha256": "5261f1f9cd063db98a1cb865aaf02d6be8b8d1b229becc77846efee9814a114b",
+      "rows": 36
+    },
+    {
+      "source": "MusicQA",
+      "file": "eval.jsonl",
+      "sha256": "734546a4ec6e370b0180aa02f672ec3e2598b4b05ca7f3f536576b68251fde94",
+      "rows": 5040
+    },
+    {
+      "source": "MusicQA",
+      "file": "pretrain.jsonl",
+      "sha256": "d4a0452269ec03aafb9f60ae11ab335aed175030cf446e89ebe5592ab75032e1",
+      "rows": 42867
+    },
+    {
+      "source": "MusicQA",
+      "file": "train.jsonl",
+      "sha256": "133aac5d8b20f1858d22df9b8e38b88d9365343deffd168531acf6ce5439b161",
+      "rows": 70011
+    },
+    {
+      "source": "MusicAVQA (audio-only)",
+      "file": "test.jsonl",
+      "sha256": "2139470ffe7bb91a8d724c5d965dc780c807e5a287e8e890064a92a5d48614b4",
+      "rows": 1611
+    },
+    {
+      "source": "MusicAVQA (audio-only)",
+      "file": "train.jsonl",
+      "sha256": "0e0c306bd99b333d248cf79858c5c5e3dbe088b276125ea52570f8e620957460",
+      "rows": 5633
+    },
+    {
+      "source": "MusicAVQA (audio-only)",
+      "file": "val.jsonl",
+      "sha256": "c09d4a54f104d28c4fcbdbaf218cde65aef03659b632b7ace23e655d1037f975",
+      "rows": 806
+    },
+    {
+      "source": "MusicBench",
+      "file": "train.jsonl",
+      "sha256": "9d4945127212f870f14a1f5e6a8ce675c07df3048fc925116c2547877ed20b7d",
+      "rows": 20961
+    },
+    {
+      "source": "MusicBench",
+      "file": "train.jsonl",
+      "sha256": "a475d2f203c6ba4f647dff38652d5d75333c8bb7f746e3a652c0abe69192b765",
+      "rows": 618056
+    },
+    {
+      "source": "MusicBench",
+      "file": "yourmt3.jsonl",
+      "sha256": "845f56ba17f73ccc178280bdd9dd00051e32126747fd6e2312a824d768f0345b",
+      "rows": 145799
+    },
+    {
+      "source": "Mu-LLaMA",
+      "file": "eval.jsonl",
+      "sha256": "734546a4ec6e370b0180aa02f672ec3e2598b4b05ca7f3f536576b68251fde94",
+      "rows": 5040
+    },
+    {
+      "source": "Mu-LLaMA",
+      "file": "pretrain.jsonl",
+      "sha256": "d4a0452269ec03aafb9f60ae11ab335aed175030cf446e89ebe5592ab75032e1",
+      "rows": 42867
+    },
+    {
+      "source": "Mu-LLaMA",
+      "file": "train.jsonl",
+      "sha256": "133aac5d8b20f1858d22df9b8e38b88d9365343deffd168531acf6ce5439b161",
+      "rows": 70011
+    },
+    {
+      "source": "NSynth",
+      "file": "train.jsonl",
+      "sha256": "c72d05d2523969fa50b6cc9dffe0642e4c13a8ad336389721261d03a5ec99151",
+      "rows": 289205
+    },
+    {
+      "source": "FMA",
+      "file": "train.jsonl",
+      "sha256": "05b0ecbc804963ccc16702959180e9faeb1c52b30b7d6625045cf10d66a10c2f",
+      "rows": 1547577
+    },
+    {
+      "source": "FMA",
+      "file": "yourmt3.jsonl",
+      "sha256": "984d1e66616e7fadfc25dd2b02287f1b056f03df677fc51b975245712db79cee",
+      "rows": 106554
+    },
+    {
+      "source": "FMA",
+      "file": "FMA.jsonl",
+      "sha256": "7693f7c4d98bd47ab30af81a1a046bfcc1b25cee8c36009e773fecc465888524",
+      "rows": 616
+    },
+    {
+      "source": "MUSDB-HQ",
+      "file": "train.jsonl",
+      "sha256": "3c18d92a7595191f33c60c26cccfbb3853e6972bb9f2b7155b1a18da0efe2bbf",
+      "rows": 8940
+    },
+    {
+      "source": "Million Song Dataset",
+      "file": "train.jsonl",
+      "sha256": "9930c7d326ac68555e832f38c68cec44244a7c1424e3afa295e2af9ac8b2ebc7",
+      "rows": 1382014
+    },
+    {
+      "source": "Million Song Dataset",
+      "file": "MSD.jsonl",
+      "sha256": "830bf913cb1a395a28a3cbb20ef9ee6db09e1ebcf2424760b3c158be164fc183",
+      "rows": 20082
+    },
+    {
+      "source": "MF-Skills",
+      "file": "cot_caption.jsonl",
+      "sha256": "25cec5ce4a9b90b0d82ccfba3f7129eae83c8463ed8788e73ee680f49c23941a",
+      "rows": 31773
+    },
+    {
+      "source": "MF-Skills",
+      "file": "cot_qa.jsonl",
+      "sha256": "452ba20c88a798cd5546c9c8b8989495986cfe44dedc6fe943ad7ecfaf9d2fb3",
+      "rows": 117785
+    }
+  ],
+  "metadata_limitations": [
+    "Public release membership does not prove exact checkpoint row-level membership.",
+    "Unreleased filtering and inherited Whisper/AF-Whisper membership remain unavailable.",
+    "Audio availability and metadata availability are separate; audio was not downloaded."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "version": "paper-v1",
+  "artifacts": {
+    "benchmark_summary.csv": {
+      "source_sha256": "2aecafe474594bd14d06bd98769c5f0212b15da7b343fb300243f93d1c605eb4",
+      "export_sha256": "ed2342ada26faf7e1f70f6faae2290cbfe53405b5c7697a80d22bece856d431c"
+    },
+    "support_mean.csv": {
+      "source_sha256": "49eaa17bcda8f3b4912c1cf6b1fdab2e8787b9107a657fa1cc867b2c2cc612f3",
+      "export_sha256": "49eaa17bcda8f3b4912c1cf6b1fdab2e8787b9107a657fa1cc867b2c2cc612f3"
+    },
+    "all58_reference.csv": {
+      "source_sha256": "f02dd02d2f70f6438b22ab9a10a6639f9fccdde9b6ec3bc7162f85ae2ed56b0c",
+      "export_sha256": "f02dd02d2f70f6438b22ab9a10a6639f9fccdde9b6ec3bc7162f85ae2ed56b0c"
+    },
+    "audio_overlap_comparisons.csv": {
+      "source_sha256": "0895bc15164caece550ea68835b6b705aa19a6247a0fb6ea29b13ecb5833b3cd",
+      "export_sha256": "ef60b46430e58b9bb2740b6a928be1d867a4c00cc9f5492aee91f527b03b5857"
+    },
+    "clap_regression_candidates.csv": {
+      "source_sha256": "2a69625a77109d02584c999601d9d5701cd32096d550d7991d9c1ed10dc0064f",
+      "export_sha256": "2a69625a77109d02584c999601d9d5701cd32096d550d7991d9c1ed10dc0064f"
+    },
+    "clap_regression_summary.csv": {
+      "source_sha256": "11ed9322d3913acc00008fbb86fd8bce4835d3bb18305d293a07f9a637a069af",
+      "export_sha256": "11ed9322d3913acc00008fbb86fd8bce4835d3bb18305d293a07f9a637a069af"
+    },
+    "clap_regression_draws.csv": {
+      "source_sha256": "9314b7f3e0895e878f97c81ce1609cf4174b71c724df5a1aa4405cbe5c72d3de",
+      "export_sha256": "9314b7f3e0895e878f97c81ce1609cf4174b71c724df5a1aa4405cbe5c72d3de"
+    },
+    "mf_candidates.csv": {
+      "source_sha256": "69ca4b2e9ffb5e3e0612daf259661e8f2945f378006d1219af428f0d762523b0",
+      "export_sha256": "69ca4b2e9ffb5e3e0612daf259661e8f2945f378006d1219af428f0d762523b0"
+    },
+    "benchmark.csv": {
+      "source_sha256": "fdb06f0171b9948cdc46837e6d5c0b0bac74dfe034a5a6e42cb668c157489561",
+      "export_sha256": "fdb06f0171b9948cdc46837e6d5c0b0bac74dfe034a5a6e42cb668c157489561"
+    },
+    "benchmark_draws.csv": {
+      "source_sha256": "399be74f47a8eb4ae5c15f9981ed7ef89950fb3f3683ab7ecb6f5d23d418ecca",
+      "export_sha256": "0b1a063f9418d378d61c1a1de6d069c28bdc046670d615f0eab1909d388e2103"
+    }
+  },
+  "benchmark_error_bars": "sample SD over eight paired nested support draws",
+  "audio_error_bars": "95% paired recording-bootstrap percentile intervals; 2000 resamples; seed 20260912"
+}

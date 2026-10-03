@@ -1,0 +1,33 @@
+{
+  "version": "audio-overlap-exact-v1",
+  "primary_rule": "union of documented YouTube-ID matches and exact normalized artist/title agreement",
+  "exclude_rules": [
+    "fuzzy_artist_title",
+    "title_only_exact",
+    "title_only_fuzzy",
+    "relaxed_artist_title"
+  ],
+  "identity_interpretation": "possible song exposure; neither exact artist/title nor video ID establishes identical audio excerpts",
+  "uncertain_splits": "Keep known validation/test partitions out of primary training exposure. Preserve as provenance, not selected by outcome.",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 20260912,
+    "unit": "recording",
+    "paired": true,
+    "interval": "percentile 95%; excluded-minus-full differences from shared resamples"
+  },
+  "normalization": "NFKD ASCII; casefold; [a-z0-9] tokens joined with spaces; artists remove feat/featuring/ft and replace & with and; titles retain official/lyrics/etc.",
+  "counts": {
+    "test_recordings": 4183,
+    "mf_id_matches": 1142,
+    "clap_id_matches": 3,
+    "mf_exact_artist_title": 692,
+    "clap_exact_artist_title": 0,
+    "mf_added": 558,
+    "clap_added": 0,
+    "mf_excluded": 1700,
+    "clap_excluded": 3,
+    "shared_excluded": 1703,
+    "shared_remaining": 2480
+  }
+}

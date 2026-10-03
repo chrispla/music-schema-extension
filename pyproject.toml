@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "music-schema-extension"
+version = "0.1.0"
+description = "Recording-level music attribute schema-extension benchmark"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3"]
+
+[project.optional-dependencies]
+cnn = ["numpy>=1.26,<2", "torch==2.5.1", "torchaudio==2.5.1"]
+clap = ["numpy>=1.26,<2", "torch==2.5.1", "torchaudio==2.5.1", "torchvision==0.20.1", "transformers==5.15.1", "laion-clap @ git+https://github.com/LAION-AI/CLAP.git@1fd4c37df5ffbfcfbad5415c170bc66cf94c9994"]
+audio = ["soundfile>=0.12,<0.14"]
+plot = ["matplotlib>=3.7,<4"]
+test = ["pytest>=7,<9"]
+
+[project.scripts]
+music-schema = "music_schema_extension.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["music_schema_extension*", "baselines*"]
+
+[tool.setuptools.package-data]
+baselines = ["notices/*"]
+
+[tool.setuptools.data-files]
+"share/music-schema-extension/configs/paper" = ["configs/paper/scenarios.json", "configs/paper/memberships.json", "configs/paper/supports.json"]

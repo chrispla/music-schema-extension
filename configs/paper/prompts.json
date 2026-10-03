@@ -1,0 +1,2970 @@
+{
+  "styles": {
+    "V1": "Phrase",
+    "V2": "This music has ...",
+    "V3": "A music recording with ..."
+  },
+  "attributes": [
+    {
+      "attribute": "Vocal Register",
+      "category": "Vocals",
+      "definition": "Describes the vocal range of lead vocal performance on a scale from low to high.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Very low-pitched lead vocals.",
+          "V2": "This music has very low-pitched lead vocals.",
+          "V3": "A music recording with very low-pitched lead vocals."
+        },
+        {
+          "value": 0.25,
+          "V1": "Low-pitched lead vocals.",
+          "V2": "This music has low-pitched lead vocals.",
+          "V3": "A music recording with low-pitched lead vocals."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lead vocals in a middle register.",
+          "V2": "This music has lead vocals in a middle register.",
+          "V3": "A music recording with lead vocals in a middle register."
+        },
+        {
+          "value": 0.75,
+          "V1": "High-pitched lead vocals.",
+          "V2": "This music has high-pitched lead vocals.",
+          "V3": "A music recording with high-pitched lead vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very high-pitched lead vocals.",
+          "V2": "This music has very high-pitched lead vocals.",
+          "V3": "A music recording with very high-pitched lead vocals."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Very low-pitched lead vocals.",
+          "V2": "This music has very low-pitched lead vocals.",
+          "V3": "A music recording with very low-pitched lead vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very high-pitched lead vocals.",
+          "V2": "This music has very high-pitched lead vocals.",
+          "V3": "A music recording with very high-pitched lead vocals."
+        }
+      ]
+    },
+    {
+      "attribute": "Vocal Timbre Thin to Full",
+      "category": "Vocals",
+      "definition": "Expresses the timbre from thin and wispy to full and resonant.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "A very thin lead vocal tone.",
+          "V2": "This music has a very thin lead vocal tone.",
+          "V3": "A music recording with a very thin lead vocal tone."
+        },
+        {
+          "value": 0.25,
+          "V1": "A somewhat thin lead vocal tone.",
+          "V2": "This music has a somewhat thin lead vocal tone.",
+          "V3": "A music recording with a somewhat thin lead vocal tone."
+        },
+        {
+          "value": 0.5,
+          "V1": "A lead vocal tone between thin and full.",
+          "V2": "This music has a lead vocal tone between thin and full.",
+          "V3": "A music recording with a lead vocal tone between thin and full."
+        },
+        {
+          "value": 0.75,
+          "V1": "A somewhat full lead vocal tone.",
+          "V2": "This music has a somewhat full lead vocal tone.",
+          "V3": "A music recording with a somewhat full lead vocal tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very full lead vocal tone.",
+          "V2": "This music has a very full lead vocal tone.",
+          "V3": "A music recording with a very full lead vocal tone."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "A very thin lead vocal tone.",
+          "V2": "This music has a very thin lead vocal tone.",
+          "V3": "A music recording with a very thin lead vocal tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very full lead vocal tone.",
+          "V2": "This music has a very full lead vocal tone.",
+          "V3": "A music recording with a very full lead vocal tone."
+        }
+      ]
+    },
+    {
+      "attribute": "Vocal Breathiness",
+      "category": "Vocals",
+      "definition": "Indicates breathiness in the vocal delivery, characterized by airiness in the voice.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no audible breathiness.",
+          "V2": "This music has lead vocals with no audible breathiness.",
+          "V3": "A music recording with lead vocals with no audible breathiness."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slightly breathy lead vocals.",
+          "V2": "This music has slightly breathy lead vocals.",
+          "V3": "A music recording with slightly breathy lead vocals."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderately breathy lead vocals.",
+          "V2": "This music has moderately breathy lead vocals.",
+          "V3": "A music recording with moderately breathy lead vocals."
+        },
+        {
+          "value": 0.75,
+          "V1": "Very breathy lead vocals.",
+          "V2": "This music has very breathy lead vocals.",
+          "V3": "A music recording with very breathy lead vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely breathy lead vocals.",
+          "V2": "This music has extremely breathy lead vocals.",
+          "V3": "A music recording with extremely breathy lead vocals."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no audible breathiness.",
+          "V2": "This music has lead vocals with no audible breathiness.",
+          "V3": "A music recording with lead vocals with no audible breathiness."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely breathy lead vocals.",
+          "V2": "This music has extremely breathy lead vocals.",
+          "V3": "A music recording with extremely breathy lead vocals."
+        }
+      ]
+    },
+    {
+      "attribute": "Vocal Smoothness",
+      "category": "Vocals",
+      "definition": "Indicates smoothness, reflecting the absence of roughness or raspiness.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no smoothness of tone.",
+          "V2": "This music has lead vocals with no smoothness of tone.",
+          "V3": "A music recording with lead vocals with no smoothness of tone."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slightly smooth lead vocals.",
+          "V2": "This music has slightly smooth lead vocals.",
+          "V3": "A music recording with slightly smooth lead vocals."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderately smooth lead vocals.",
+          "V2": "This music has moderately smooth lead vocals.",
+          "V3": "A music recording with moderately smooth lead vocals."
+        },
+        {
+          "value": 0.75,
+          "V1": "Very smooth lead vocals.",
+          "V2": "This music has very smooth lead vocals.",
+          "V3": "A music recording with very smooth lead vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely smooth lead vocals.",
+          "V2": "This music has extremely smooth lead vocals.",
+          "V3": "A music recording with extremely smooth lead vocals."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no smoothness of tone.",
+          "V2": "This music has lead vocals with no smoothness of tone.",
+          "V3": "A music recording with lead vocals with no smoothness of tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely smooth lead vocals.",
+          "V2": "This music has extremely smooth lead vocals.",
+          "V3": "A music recording with extremely smooth lead vocals."
+        }
+      ]
+    },
+    {
+      "attribute": "Vocal Grittiness",
+      "category": "Vocals",
+      "definition": "Reflects the presence of roughness or raspiness in vocal delivery.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no audible grittiness.",
+          "V2": "This music has lead vocals with no audible grittiness.",
+          "V3": "A music recording with lead vocals with no audible grittiness."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slightly gritty lead vocals.",
+          "V2": "This music has slightly gritty lead vocals.",
+          "V3": "A music recording with slightly gritty lead vocals."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderately gritty lead vocals.",
+          "V2": "This music has moderately gritty lead vocals.",
+          "V3": "A music recording with moderately gritty lead vocals."
+        },
+        {
+          "value": 0.75,
+          "V1": "Very gritty lead vocals.",
+          "V2": "This music has very gritty lead vocals.",
+          "V3": "A music recording with very gritty lead vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely gritty lead vocals.",
+          "V2": "This music has extremely gritty lead vocals.",
+          "V3": "A music recording with extremely gritty lead vocals."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no audible grittiness.",
+          "V2": "This music has lead vocals with no audible grittiness.",
+          "V3": "A music recording with lead vocals with no audible grittiness."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely gritty lead vocals.",
+          "V2": "This music has extremely gritty lead vocals.",
+          "V3": "A music recording with extremely gritty lead vocals."
+        }
+      ]
+    },
+    {
+      "attribute": "Vocal Nasality",
+      "category": "Vocals",
+      "definition": "Measures nasality, the pinched or ‘plugged‑up’ quality in vocal delivery.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no audible nasality.",
+          "V2": "This music has lead vocals with no audible nasality.",
+          "V3": "A music recording with lead vocals with no audible nasality."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slightly nasal lead vocals.",
+          "V2": "This music has slightly nasal lead vocals.",
+          "V3": "A music recording with slightly nasal lead vocals."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderately nasal lead vocals.",
+          "V2": "This music has moderately nasal lead vocals.",
+          "V3": "A music recording with moderately nasal lead vocals."
+        },
+        {
+          "value": 0.75,
+          "V1": "Very nasal lead vocals.",
+          "V2": "This music has very nasal lead vocals.",
+          "V3": "A music recording with very nasal lead vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely nasal lead vocals.",
+          "V2": "This music has extremely nasal lead vocals.",
+          "V3": "A music recording with extremely nasal lead vocals."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lead vocals with no audible nasality.",
+          "V2": "This music has lead vocals with no audible nasality.",
+          "V3": "A music recording with lead vocals with no audible nasality."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely nasal lead vocals.",
+          "V2": "This music has extremely nasal lead vocals.",
+          "V3": "A music recording with extremely nasal lead vocals."
+        }
+      ]
+    },
+    {
+      "attribute": "Vocal Accompaniment",
+      "category": "Vocals",
+      "definition": "Indicates the importance of non‑lead vocal accompaniment in a track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No backing vocals.",
+          "V2": "This music has no backing vocals.",
+          "V3": "A music recording with no backing vocals."
+        },
+        {
+          "value": 0.25,
+          "V1": "Backing vocals in a minor role.",
+          "V2": "This music has backing vocals in a minor role.",
+          "V3": "A music recording with backing vocals in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Backing vocals in a supporting role.",
+          "V2": "This music has backing vocals in a supporting role.",
+          "V3": "A music recording with backing vocals in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Backing vocals in a prominent role.",
+          "V2": "This music has backing vocals in a prominent role.",
+          "V3": "A music recording with backing vocals in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Backing vocals in a dominant role.",
+          "V2": "This music has backing vocals in a dominant role.",
+          "V3": "A music recording with backing vocals in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No backing vocals.",
+          "V2": "This music has no backing vocals.",
+          "V3": "A music recording with no backing vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Backing vocals in a dominant role.",
+          "V2": "This music has backing vocals in a dominant role.",
+          "V3": "A music recording with backing vocals in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Minor / Major Key Tonality",
+      "category": "Harmony",
+      "definition": "Indicates whether the tonality is minor, major, or ambiguous.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Clearly minor tonality.",
+          "V2": "This music has clearly minor tonality.",
+          "V3": "A music recording with clearly minor tonality."
+        },
+        {
+          "value": 0.25,
+          "V1": "Predominantly minor tonality.",
+          "V2": "This music has predominantly minor tonality.",
+          "V3": "A music recording with predominantly minor tonality."
+        },
+        {
+          "value": 0.5,
+          "V1": "Tonality ambiguous between minor and major.",
+          "V2": "This music has tonality ambiguous between minor and major.",
+          "V3": "A music recording with tonality ambiguous between minor and major."
+        },
+        {
+          "value": 0.75,
+          "V1": "Predominantly major tonality.",
+          "V2": "This music has predominantly major tonality.",
+          "V3": "A music recording with predominantly major tonality."
+        },
+        {
+          "value": 1.0,
+          "V1": "Clearly major tonality.",
+          "V2": "This music has clearly major tonality.",
+          "V3": "A music recording with clearly major tonality."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Clearly minor tonality.",
+          "V2": "This music has clearly minor tonality.",
+          "V3": "A music recording with clearly minor tonality."
+        },
+        {
+          "value": 1.0,
+          "V1": "Clearly major tonality.",
+          "V2": "This music has clearly major tonality.",
+          "V3": "A music recording with clearly major tonality."
+        }
+      ]
+    },
+    {
+      "attribute": "Harmonic Sophistication",
+      "category": "Harmony",
+      "definition": "Captures the complexity of harmony, from simple to complex chromatic notes.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Very simple harmony.",
+          "V2": "This music has very simple harmony.",
+          "V3": "A music recording with very simple harmony."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slightly complex harmony.",
+          "V2": "This music has slightly complex harmony.",
+          "V3": "A music recording with slightly complex harmony."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderately complex harmony.",
+          "V2": "This music has moderately complex harmony.",
+          "V3": "A music recording with moderately complex harmony."
+        },
+        {
+          "value": 0.75,
+          "V1": "Highly complex harmony.",
+          "V2": "This music has highly complex harmony.",
+          "V3": "A music recording with highly complex harmony."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely complex harmony.",
+          "V2": "This music has extremely complex harmony.",
+          "V3": "A music recording with extremely complex harmony."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Very simple harmony.",
+          "V2": "This music has very simple harmony.",
+          "V3": "A music recording with very simple harmony."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely complex harmony.",
+          "V2": "This music has extremely complex harmony.",
+          "V3": "A music recording with extremely complex harmony."
+        }
+      ]
+    },
+    {
+      "attribute": "Tempo",
+      "category": "Rhythm",
+      "definition": "Describes the song’s tempo and how other factors affect the perceived speed.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "A very slow tempo.",
+          "V2": "This music has a very slow tempo.",
+          "V3": "A music recording with a very slow tempo."
+        },
+        {
+          "value": 0.25,
+          "V1": "A slow tempo.",
+          "V2": "This music has a slow tempo.",
+          "V3": "A music recording with a slow tempo."
+        },
+        {
+          "value": 0.5,
+          "V1": "A moderate tempo.",
+          "V2": "This music has a moderate tempo.",
+          "V3": "A music recording with a moderate tempo."
+        },
+        {
+          "value": 0.75,
+          "V1": "A fast tempo.",
+          "V2": "This music has a fast tempo.",
+          "V3": "A music recording with a fast tempo."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very fast tempo.",
+          "V2": "This music has a very fast tempo.",
+          "V3": "A music recording with a very fast tempo."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "A very slow tempo.",
+          "V2": "This music has a very slow tempo.",
+          "V3": "A music recording with a very slow tempo."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very fast tempo.",
+          "V2": "This music has a very fast tempo.",
+          "V3": "A music recording with a very fast tempo."
+        }
+      ]
+    },
+    {
+      "attribute": "Cut Time Feel",
+      "category": "Rhythm",
+      "definition": "Reflects the presence of a ‘cut time’ feel, where the rhythm is felt in half‑time.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No cut-time feel.",
+          "V2": "This music has no cut-time feel.",
+          "V3": "A music recording with no cut-time feel."
+        },
+        {
+          "value": 0.25,
+          "V1": "A slight cut-time feel.",
+          "V2": "This music has a slight cut-time feel.",
+          "V3": "A music recording with a slight cut-time feel."
+        },
+        {
+          "value": 0.5,
+          "V1": "A moderate cut-time feel.",
+          "V2": "This music has a moderate cut-time feel.",
+          "V3": "A music recording with a moderate cut-time feel."
+        },
+        {
+          "value": 0.75,
+          "V1": "A strong cut-time feel.",
+          "V2": "This music has a strong cut-time feel.",
+          "V3": "A music recording with a strong cut-time feel."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very strong cut-time feel.",
+          "V2": "This music has a very strong cut-time feel.",
+          "V3": "A music recording with a very strong cut-time feel."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No cut-time feel.",
+          "V2": "This music has no cut-time feel.",
+          "V3": "A music recording with no cut-time feel."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very strong cut-time feel.",
+          "V2": "This music has a very strong cut-time feel.",
+          "V3": "A music recording with a very strong cut-time feel."
+        }
+      ]
+    },
+    {
+      "attribute": "Triple Meter",
+      "category": "Rhythm",
+      "definition": "Indicates the presence of a triple meter, such as 3/4 time.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No triple meter.",
+          "V2": "This music has no triple meter.",
+          "V3": "A music recording with no triple meter."
+        },
+        {
+          "value": 0.25,
+          "V1": "Triple meter in a small part of the music.",
+          "V2": "This music has triple meter in a small part of the music.",
+          "V3": "A music recording with triple meter in a small part of the music."
+        },
+        {
+          "value": 0.5,
+          "V1": "Triple meter in about half of the music.",
+          "V2": "This music has triple meter in about half of the music.",
+          "V3": "A music recording with triple meter in about half of the music."
+        },
+        {
+          "value": 0.75,
+          "V1": "Triple meter in most of the music.",
+          "V2": "This music has triple meter in most of the music.",
+          "V3": "A music recording with triple meter in most of the music."
+        },
+        {
+          "value": 1.0,
+          "V1": "Triple meter throughout the music.",
+          "V2": "This music has triple meter throughout the music.",
+          "V3": "A music recording with triple meter throughout the music."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No triple meter.",
+          "V2": "This music has no triple meter.",
+          "V3": "A music recording with no triple meter."
+        },
+        {
+          "value": 1.0,
+          "V1": "Triple meter throughout the music.",
+          "V2": "This music has triple meter throughout the music.",
+          "V3": "A music recording with triple meter throughout the music."
+        }
+      ]
+    },
+    {
+      "attribute": "Compound Meter",
+      "category": "Rhythm",
+      "definition": "Indicates the presence of compound meter, combining triple and duple rhythms.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No compound meter.",
+          "V2": "This music has no compound meter.",
+          "V3": "A music recording with no compound meter."
+        },
+        {
+          "value": 0.25,
+          "V1": "Compound meter in a small part of the music.",
+          "V2": "This music has compound meter in a small part of the music.",
+          "V3": "A music recording with compound meter in a small part of the music."
+        },
+        {
+          "value": 0.5,
+          "V1": "Compound meter in about half of the music.",
+          "V2": "This music has compound meter in about half of the music.",
+          "V3": "A music recording with compound meter in about half of the music."
+        },
+        {
+          "value": 0.75,
+          "V1": "Compound meter in most of the music.",
+          "V2": "This music has compound meter in most of the music.",
+          "V3": "A music recording with compound meter in most of the music."
+        },
+        {
+          "value": 1.0,
+          "V1": "Compound meter throughout the music.",
+          "V2": "This music has compound meter throughout the music.",
+          "V3": "A music recording with compound meter throughout the music."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No compound meter.",
+          "V2": "This music has no compound meter.",
+          "V3": "A music recording with no compound meter."
+        },
+        {
+          "value": 1.0,
+          "V1": "Compound meter throughout the music.",
+          "V2": "This music has compound meter throughout the music.",
+          "V3": "A music recording with compound meter throughout the music."
+        }
+      ]
+    },
+    {
+      "attribute": "Odd Meter",
+      "category": "Rhythm",
+      "definition": "Reflects the presence of odd meters, such as 5 or 7 beats per measure.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No odd meter.",
+          "V2": "This music has no odd meter.",
+          "V3": "A music recording with no odd meter."
+        },
+        {
+          "value": 0.25,
+          "V1": "Odd meter in a small part of the music.",
+          "V2": "This music has odd meter in a small part of the music.",
+          "V3": "A music recording with odd meter in a small part of the music."
+        },
+        {
+          "value": 0.5,
+          "V1": "Odd meter in about half of the music.",
+          "V2": "This music has odd meter in about half of the music.",
+          "V3": "A music recording with odd meter in about half of the music."
+        },
+        {
+          "value": 0.75,
+          "V1": "Odd meter in most of the music.",
+          "V2": "This music has odd meter in most of the music.",
+          "V3": "A music recording with odd meter in most of the music."
+        },
+        {
+          "value": 1.0,
+          "V1": "Odd meter throughout the music.",
+          "V2": "This music has odd meter throughout the music.",
+          "V3": "A music recording with odd meter throughout the music."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No odd meter.",
+          "V2": "This music has no odd meter.",
+          "V3": "A music recording with no odd meter."
+        },
+        {
+          "value": 1.0,
+          "V1": "Odd meter throughout the music.",
+          "V2": "This music has odd meter throughout the music.",
+          "V3": "A music recording with odd meter throughout the music."
+        }
+      ]
+    },
+    {
+      "attribute": "Swing Feel",
+      "category": "Rhythm",
+      "definition": "Measures swing feel, where the first 8th note is longer than the second.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No swing feel.",
+          "V2": "This music has no swing feel.",
+          "V3": "A music recording with no swing feel."
+        },
+        {
+          "value": 0.25,
+          "V1": "A slight swing feel.",
+          "V2": "This music has a slight swing feel.",
+          "V3": "A music recording with a slight swing feel."
+        },
+        {
+          "value": 0.5,
+          "V1": "A moderate swing feel.",
+          "V2": "This music has a moderate swing feel.",
+          "V3": "A music recording with a moderate swing feel."
+        },
+        {
+          "value": 0.75,
+          "V1": "A strong swing feel.",
+          "V2": "This music has a strong swing feel.",
+          "V3": "A music recording with a strong swing feel."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very strong swing feel.",
+          "V2": "This music has a very strong swing feel.",
+          "V3": "A music recording with a very strong swing feel."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No swing feel.",
+          "V2": "This music has no swing feel.",
+          "V3": "A music recording with no swing feel."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very strong swing feel.",
+          "V2": "This music has a very strong swing feel.",
+          "V3": "A music recording with a very strong swing feel."
+        }
+      ]
+    },
+    {
+      "attribute": "Shuffle Feel",
+      "category": "Rhythm",
+      "definition": "Similar to swing feel, but with more pronounced articulation of each note.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No shuffle feel.",
+          "V2": "This music has no shuffle feel.",
+          "V3": "A music recording with no shuffle feel."
+        },
+        {
+          "value": 0.25,
+          "V1": "A slight shuffle feel.",
+          "V2": "This music has a slight shuffle feel.",
+          "V3": "A music recording with a slight shuffle feel."
+        },
+        {
+          "value": 0.5,
+          "V1": "A moderate shuffle feel.",
+          "V2": "This music has a moderate shuffle feel.",
+          "V3": "A music recording with a moderate shuffle feel."
+        },
+        {
+          "value": 0.75,
+          "V1": "A strong shuffle feel.",
+          "V2": "This music has a strong shuffle feel.",
+          "V3": "A music recording with a strong shuffle feel."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very strong shuffle feel.",
+          "V2": "This music has a very strong shuffle feel.",
+          "V3": "A music recording with a very strong shuffle feel."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No shuffle feel.",
+          "V2": "This music has no shuffle feel.",
+          "V3": "A music recording with no shuffle feel."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very strong shuffle feel.",
+          "V2": "This music has a very strong shuffle feel.",
+          "V3": "A music recording with a very strong shuffle feel."
+        }
+      ]
+    },
+    {
+      "attribute": "Syncopation Low to High",
+      "category": "Rhythm",
+      "definition": "Indicates syncopation, where rhythm emphasizes offbeats or anticipations.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No rhythmic syncopation.",
+          "V2": "This music has no rhythmic syncopation.",
+          "V3": "A music recording with no rhythmic syncopation."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight rhythmic syncopation.",
+          "V2": "This music has slight rhythmic syncopation.",
+          "V3": "A music recording with slight rhythmic syncopation."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate rhythmic syncopation.",
+          "V2": "This music has moderate rhythmic syncopation.",
+          "V3": "A music recording with moderate rhythmic syncopation."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong rhythmic syncopation.",
+          "V2": "This music has strong rhythmic syncopation.",
+          "V3": "A music recording with strong rhythmic syncopation."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very strong rhythmic syncopation.",
+          "V2": "This music has very strong rhythmic syncopation.",
+          "V3": "A music recording with very strong rhythmic syncopation."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No rhythmic syncopation.",
+          "V2": "This music has no rhythmic syncopation.",
+          "V3": "A music recording with no rhythmic syncopation."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very strong rhythmic syncopation.",
+          "V2": "This music has very strong rhythmic syncopation.",
+          "V3": "A music recording with very strong rhythmic syncopation."
+        }
+      ]
+    },
+    {
+      "attribute": "Backbeat",
+      "category": "Rhythm",
+      "definition": "Measures the dominance of a backbeat rhythm, with emphasis on beats 2 and 4.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No backbeat emphasis on beats two and four.",
+          "V2": "This music has no backbeat emphasis on beats two and four.",
+          "V3": "A music recording with no backbeat emphasis on beats two and four."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight backbeat emphasis on beats two and four.",
+          "V2": "This music has slight backbeat emphasis on beats two and four.",
+          "V3": "A music recording with slight backbeat emphasis on beats two and four."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate backbeat emphasis on beats two and four.",
+          "V2": "This music has moderate backbeat emphasis on beats two and four.",
+          "V3": "A music recording with moderate backbeat emphasis on beats two and four."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong backbeat emphasis on beats two and four.",
+          "V2": "This music has strong backbeat emphasis on beats two and four.",
+          "V3": "A music recording with strong backbeat emphasis on beats two and four."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very strong backbeat emphasis on beats two and four.",
+          "V2": "This music has very strong backbeat emphasis on beats two and four.",
+          "V3": "A music recording with very strong backbeat emphasis on beats two and four."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No backbeat emphasis on beats two and four.",
+          "V2": "This music has no backbeat emphasis on beats two and four.",
+          "V3": "A music recording with no backbeat emphasis on beats two and four."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very strong backbeat emphasis on beats two and four.",
+          "V2": "This music has very strong backbeat emphasis on beats two and four.",
+          "V3": "A music recording with very strong backbeat emphasis on beats two and four."
+        }
+      ]
+    },
+    {
+      "attribute": "Danceability",
+      "category": "Rhythm",
+      "definition": "Rates how suitable the song is for dancing, from low to high.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No suitability for dancing.",
+          "V2": "This music has no suitability for dancing.",
+          "V3": "A music recording with no suitability for dancing."
+        },
+        {
+          "value": 0.25,
+          "V1": "Low suitability for dancing.",
+          "V2": "This music has low suitability for dancing.",
+          "V3": "A music recording with low suitability for dancing."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate suitability for dancing.",
+          "V2": "This music has moderate suitability for dancing.",
+          "V3": "A music recording with moderate suitability for dancing."
+        },
+        {
+          "value": 0.75,
+          "V1": "High suitability for dancing.",
+          "V2": "This music has high suitability for dancing.",
+          "V3": "A music recording with high suitability for dancing."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very high suitability for dancing.",
+          "V2": "This music has very high suitability for dancing.",
+          "V3": "A music recording with very high suitability for dancing."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No suitability for dancing.",
+          "V2": "This music has no suitability for dancing.",
+          "V3": "A music recording with no suitability for dancing."
+        },
+        {
+          "value": 1.0,
+          "V1": "Very high suitability for dancing.",
+          "V2": "This music has very high suitability for dancing.",
+          "V3": "A music recording with very high suitability for dancing."
+        }
+      ]
+    },
+    {
+      "attribute": "Drum Set",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence and dominance of a drum set in the song.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No drum set.",
+          "V2": "This music has no drum set.",
+          "V3": "A music recording with no drum set."
+        },
+        {
+          "value": 0.25,
+          "V1": "Drum set in a minor role.",
+          "V2": "This music has drum set in a minor role.",
+          "V3": "A music recording with drum set in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Drum set in a supporting role.",
+          "V2": "This music has drum set in a supporting role.",
+          "V3": "A music recording with drum set in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Drum set in a prominent role.",
+          "V2": "This music has drum set in a prominent role.",
+          "V3": "A music recording with drum set in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Drum set in a dominant role.",
+          "V2": "This music has drum set in a dominant role.",
+          "V3": "A music recording with drum set in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No drum set.",
+          "V2": "This music has no drum set.",
+          "V3": "A music recording with no drum set."
+        },
+        {
+          "value": 1.0,
+          "V1": "Drum set in a dominant role.",
+          "V2": "This music has drum set in a dominant role.",
+          "V3": "A music recording with drum set in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Drum Aggressiveness",
+      "category": "Instrumentation",
+      "definition": "Reflects the aggressiveness of the drum set performance.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Gentle drumming with no aggression.",
+          "V2": "This music has gentle drumming with no aggression.",
+          "V3": "A music recording with gentle drumming with no aggression."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slightly aggressive drumming.",
+          "V2": "This music has slightly aggressive drumming.",
+          "V3": "A music recording with slightly aggressive drumming."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderately aggressive drumming.",
+          "V2": "This music has moderately aggressive drumming.",
+          "V3": "A music recording with moderately aggressive drumming."
+        },
+        {
+          "value": 0.75,
+          "V1": "Very aggressive drumming.",
+          "V2": "This music has very aggressive drumming.",
+          "V3": "A music recording with very aggressive drumming."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely aggressive drumming.",
+          "V2": "This music has extremely aggressive drumming.",
+          "V3": "A music recording with extremely aggressive drumming."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Gentle drumming with no aggression.",
+          "V2": "This music has gentle drumming with no aggression.",
+          "V3": "A music recording with gentle drumming with no aggression."
+        },
+        {
+          "value": 1.0,
+          "V1": "Extremely aggressive drumming.",
+          "V2": "This music has extremely aggressive drumming.",
+          "V3": "A music recording with extremely aggressive drumming."
+        }
+      ]
+    },
+    {
+      "attribute": "Synthetic Drums",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence of synthetic drums, often programmed.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No synthetic drums.",
+          "V2": "This music has no synthetic drums.",
+          "V3": "A music recording with no synthetic drums."
+        },
+        {
+          "value": 0.25,
+          "V1": "Synthetic drums in a minor role.",
+          "V2": "This music has synthetic drums in a minor role.",
+          "V3": "A music recording with synthetic drums in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Synthetic drums in a supporting role.",
+          "V2": "This music has synthetic drums in a supporting role.",
+          "V3": "A music recording with synthetic drums in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Synthetic drums in a prominent role.",
+          "V2": "This music has synthetic drums in a prominent role.",
+          "V3": "A music recording with synthetic drums in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Synthetic drums in a dominant role.",
+          "V2": "This music has synthetic drums in a dominant role.",
+          "V3": "A music recording with synthetic drums in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No synthetic drums.",
+          "V2": "This music has no synthetic drums.",
+          "V3": "A music recording with no synthetic drums."
+        },
+        {
+          "value": 1.0,
+          "V1": "Synthetic drums in a dominant role.",
+          "V2": "This music has synthetic drums in a dominant role.",
+          "V3": "A music recording with synthetic drums in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Percussion",
+      "category": "Instrumentation",
+      "definition": "Reflects the dominance of percussion in the song, excluding drums.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No percussion beyond the drum kit.",
+          "V2": "This music has no percussion beyond the drum kit.",
+          "V3": "A music recording with no percussion beyond the drum kit."
+        },
+        {
+          "value": 0.25,
+          "V1": "Percussion beyond the drum kit in a minor role.",
+          "V2": "This music has percussion beyond the drum kit in a minor role.",
+          "V3": "A music recording with percussion beyond the drum kit in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Percussion beyond the drum kit in a supporting role.",
+          "V2": "This music has percussion beyond the drum kit in a supporting role.",
+          "V3": "A music recording with percussion beyond the drum kit in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Percussion beyond the drum kit in a prominent role.",
+          "V2": "This music has percussion beyond the drum kit in a prominent role.",
+          "V3": "A music recording with percussion beyond the drum kit in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Percussion beyond the drum kit in a dominant role.",
+          "V2": "This music has percussion beyond the drum kit in a dominant role.",
+          "V3": "A music recording with percussion beyond the drum kit in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No percussion beyond the drum kit.",
+          "V2": "This music has no percussion beyond the drum kit.",
+          "V3": "A music recording with no percussion beyond the drum kit."
+        },
+        {
+          "value": 1.0,
+          "V1": "Percussion beyond the drum kit in a dominant role.",
+          "V2": "This music has percussion beyond the drum kit in a dominant role.",
+          "V3": "A music recording with percussion beyond the drum kit in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Electric Guitar",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence and dominance of electric guitar(s).",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No electric guitar.",
+          "V2": "This music has no electric guitar.",
+          "V3": "A music recording with no electric guitar."
+        },
+        {
+          "value": 0.25,
+          "V1": "Electric guitar in a minor role.",
+          "V2": "This music has electric guitar in a minor role.",
+          "V3": "A music recording with electric guitar in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Electric guitar in a supporting role.",
+          "V2": "This music has electric guitar in a supporting role.",
+          "V3": "A music recording with electric guitar in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Electric guitar in a prominent role.",
+          "V2": "This music has electric guitar in a prominent role.",
+          "V3": "A music recording with electric guitar in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Electric guitar in a dominant role.",
+          "V2": "This music has electric guitar in a dominant role.",
+          "V3": "A music recording with electric guitar in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No electric guitar.",
+          "V2": "This music has no electric guitar.",
+          "V3": "A music recording with no electric guitar."
+        },
+        {
+          "value": 1.0,
+          "V1": "Electric guitar in a dominant role.",
+          "V2": "This music has electric guitar in a dominant role.",
+          "V3": "A music recording with electric guitar in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Electric Guitar Distortion",
+      "category": "Instrumentation",
+      "definition": "Measures the degree of guitar distortion, from clean to ‘dirty’.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "A clean electric guitar tone.",
+          "V2": "This music has a clean electric guitar tone.",
+          "V3": "A music recording with a clean electric guitar tone."
+        },
+        {
+          "value": 0.25,
+          "V1": "A slightly distorted electric guitar tone.",
+          "V2": "This music has a slightly distorted electric guitar tone.",
+          "V3": "A music recording with a slightly distorted electric guitar tone."
+        },
+        {
+          "value": 0.5,
+          "V1": "A moderately distorted electric guitar tone.",
+          "V2": "This music has a moderately distorted electric guitar tone.",
+          "V3": "A music recording with a moderately distorted electric guitar tone."
+        },
+        {
+          "value": 0.75,
+          "V1": "A heavily distorted electric guitar tone.",
+          "V2": "This music has a heavily distorted electric guitar tone.",
+          "V3": "A music recording with a heavily distorted electric guitar tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "An extremely distorted electric guitar tone.",
+          "V2": "This music has an extremely distorted electric guitar tone.",
+          "V3": "A music recording with an extremely distorted electric guitar tone."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "A clean electric guitar tone.",
+          "V2": "This music has a clean electric guitar tone.",
+          "V3": "A music recording with a clean electric guitar tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "An extremely distorted electric guitar tone.",
+          "V2": "This music has an extremely distorted electric guitar tone.",
+          "V3": "A music recording with an extremely distorted electric guitar tone."
+        }
+      ]
+    },
+    {
+      "attribute": "Acoustic Guitar",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence and dominance of acoustic guitar(s).",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No acoustic guitar.",
+          "V2": "This music has no acoustic guitar.",
+          "V3": "A music recording with no acoustic guitar."
+        },
+        {
+          "value": 0.25,
+          "V1": "Acoustic guitar in a minor role.",
+          "V2": "This music has acoustic guitar in a minor role.",
+          "V3": "A music recording with acoustic guitar in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Acoustic guitar in a supporting role.",
+          "V2": "This music has acoustic guitar in a supporting role.",
+          "V3": "A music recording with acoustic guitar in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Acoustic guitar in a prominent role.",
+          "V2": "This music has acoustic guitar in a prominent role.",
+          "V3": "A music recording with acoustic guitar in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Acoustic guitar in a dominant role.",
+          "V2": "This music has acoustic guitar in a dominant role.",
+          "V3": "A music recording with acoustic guitar in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No acoustic guitar.",
+          "V2": "This music has no acoustic guitar.",
+          "V3": "A music recording with no acoustic guitar."
+        },
+        {
+          "value": 1.0,
+          "V1": "Acoustic guitar in a dominant role.",
+          "V2": "This music has acoustic guitar in a dominant role.",
+          "V3": "A music recording with acoustic guitar in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "String Ensemble",
+      "category": "Instrumentation",
+      "definition": "Reflects the presence and dominance of a string ensemble in the song.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No string ensemble.",
+          "V2": "This music has no string ensemble.",
+          "V3": "A music recording with no string ensemble."
+        },
+        {
+          "value": 0.25,
+          "V1": "A string ensemble in a minor role.",
+          "V2": "This music has a string ensemble in a minor role.",
+          "V3": "A music recording with a string ensemble in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "A string ensemble in a supporting role.",
+          "V2": "This music has a string ensemble in a supporting role.",
+          "V3": "A music recording with a string ensemble in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "A string ensemble in a prominent role.",
+          "V2": "This music has a string ensemble in a prominent role.",
+          "V3": "A music recording with a string ensemble in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "A string ensemble in a dominant role.",
+          "V2": "This music has a string ensemble in a dominant role.",
+          "V3": "A music recording with a string ensemble in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No string ensemble.",
+          "V2": "This music has no string ensemble.",
+          "V3": "A music recording with no string ensemble."
+        },
+        {
+          "value": 1.0,
+          "V1": "A string ensemble in a dominant role.",
+          "V2": "This music has a string ensemble in a dominant role.",
+          "V3": "A music recording with a string ensemble in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Horn Ensemble",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence of a horn ensemble, from small to large.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No horn ensemble.",
+          "V2": "This music has no horn ensemble.",
+          "V3": "A music recording with no horn ensemble."
+        },
+        {
+          "value": 0.25,
+          "V1": "A horn ensemble in a minor role.",
+          "V2": "This music has a horn ensemble in a minor role.",
+          "V3": "A music recording with a horn ensemble in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "A horn ensemble in a supporting role.",
+          "V2": "This music has a horn ensemble in a supporting role.",
+          "V3": "A music recording with a horn ensemble in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "A horn ensemble in a prominent role.",
+          "V2": "This music has a horn ensemble in a prominent role.",
+          "V3": "A music recording with a horn ensemble in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "A horn ensemble in a dominant role.",
+          "V2": "This music has a horn ensemble in a dominant role.",
+          "V3": "A music recording with a horn ensemble in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No horn ensemble.",
+          "V2": "This music has no horn ensemble.",
+          "V3": "A music recording with no horn ensemble."
+        },
+        {
+          "value": 1.0,
+          "V1": "A horn ensemble in a dominant role.",
+          "V2": "This music has a horn ensemble in a dominant role.",
+          "V3": "A music recording with a horn ensemble in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Piano",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence of a piano in the song.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No piano.",
+          "V2": "This music has no piano.",
+          "V3": "A music recording with no piano."
+        },
+        {
+          "value": 0.25,
+          "V1": "Piano in a minor role.",
+          "V2": "This music has piano in a minor role.",
+          "V3": "A music recording with piano in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Piano in a supporting role.",
+          "V2": "This music has piano in a supporting role.",
+          "V3": "A music recording with piano in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Piano in a prominent role.",
+          "V2": "This music has piano in a prominent role.",
+          "V3": "A music recording with piano in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Piano in a dominant role.",
+          "V2": "This music has piano in a dominant role.",
+          "V3": "A music recording with piano in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No piano.",
+          "V2": "This music has no piano.",
+          "V3": "A music recording with no piano."
+        },
+        {
+          "value": 1.0,
+          "V1": "Piano in a dominant role.",
+          "V2": "This music has piano in a dominant role.",
+          "V3": "A music recording with piano in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Organ",
+      "category": "Instrumentation",
+      "definition": "Reflects the presence of an organ in the instrumentation.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No organ.",
+          "V2": "This music has no organ.",
+          "V3": "A music recording with no organ."
+        },
+        {
+          "value": 0.25,
+          "V1": "Organ in a minor role.",
+          "V2": "This music has organ in a minor role.",
+          "V3": "A music recording with organ in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Organ in a supporting role.",
+          "V2": "This music has organ in a supporting role.",
+          "V3": "A music recording with organ in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Organ in a prominent role.",
+          "V2": "This music has organ in a prominent role.",
+          "V3": "A music recording with organ in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Organ in a dominant role.",
+          "V2": "This music has organ in a dominant role.",
+          "V3": "A music recording with organ in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No organ.",
+          "V2": "This music has no organ.",
+          "V3": "A music recording with no organ."
+        },
+        {
+          "value": 1.0,
+          "V1": "Organ in a dominant role.",
+          "V2": "This music has organ in a dominant role.",
+          "V3": "A music recording with organ in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Rhodes",
+      "category": "Instrumentation",
+      "definition": "Indicates the presence of a Fender Rhodes or other electric piano.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No Rhodes electric piano.",
+          "V2": "This music has no Rhodes electric piano.",
+          "V3": "A music recording with no Rhodes electric piano."
+        },
+        {
+          "value": 0.25,
+          "V1": "Rhodes electric piano in a minor role.",
+          "V2": "This music has Rhodes electric piano in a minor role.",
+          "V3": "A music recording with Rhodes electric piano in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Rhodes electric piano in a supporting role.",
+          "V2": "This music has Rhodes electric piano in a supporting role.",
+          "V3": "A music recording with Rhodes electric piano in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Rhodes electric piano in a prominent role.",
+          "V2": "This music has Rhodes electric piano in a prominent role.",
+          "V3": "A music recording with Rhodes electric piano in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Rhodes electric piano in a dominant role.",
+          "V2": "This music has Rhodes electric piano in a dominant role.",
+          "V3": "A music recording with Rhodes electric piano in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No Rhodes electric piano.",
+          "V2": "This music has no Rhodes electric piano.",
+          "V3": "A music recording with no Rhodes electric piano."
+        },
+        {
+          "value": 1.0,
+          "V1": "Rhodes electric piano in a dominant role.",
+          "V2": "This music has Rhodes electric piano in a dominant role.",
+          "V3": "A music recording with Rhodes electric piano in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Synthesizer",
+      "category": "Instrumentation",
+      "definition": "Reflects the presence of synthesizers in the instrumentation.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No synthesizer.",
+          "V2": "This music has no synthesizer.",
+          "V3": "A music recording with no synthesizer."
+        },
+        {
+          "value": 0.25,
+          "V1": "Synthesizer in a minor role.",
+          "V2": "This music has synthesizer in a minor role.",
+          "V3": "A music recording with synthesizer in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Synthesizer in a supporting role.",
+          "V2": "This music has synthesizer in a supporting role.",
+          "V3": "A music recording with synthesizer in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Synthesizer in a prominent role.",
+          "V2": "This music has synthesizer in a prominent role.",
+          "V3": "A music recording with synthesizer in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Synthesizer in a dominant role.",
+          "V2": "This music has synthesizer in a dominant role.",
+          "V3": "A music recording with synthesizer in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No synthesizer.",
+          "V2": "This music has no synthesizer.",
+          "V3": "A music recording with no synthesizer."
+        },
+        {
+          "value": 1.0,
+          "V1": "Synthesizer in a dominant role.",
+          "V2": "This music has synthesizer in a dominant role.",
+          "V3": "A music recording with synthesizer in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Synth Timbre",
+      "category": "Instrumentation",
+      "definition": "Describes synthesizer timbres, from ambient to robotic or industrial.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "An ambient synthesizer tone.",
+          "V2": "This music has an ambient synthesizer tone.",
+          "V3": "A music recording with an ambient synthesizer tone."
+        },
+        {
+          "value": 0.25,
+          "V1": "A mostly ambient synthesizer tone.",
+          "V2": "This music has a mostly ambient synthesizer tone.",
+          "V3": "A music recording with a mostly ambient synthesizer tone."
+        },
+        {
+          "value": 0.5,
+          "V1": "A synthesizer tone between ambient and industrial.",
+          "V2": "This music has a synthesizer tone between ambient and industrial.",
+          "V3": "A music recording with a synthesizer tone between ambient and industrial."
+        },
+        {
+          "value": 0.75,
+          "V1": "A mostly robotic or industrial synthesizer tone.",
+          "V2": "This music has a mostly robotic or industrial synthesizer tone.",
+          "V3": "A music recording with a mostly robotic or industrial synthesizer tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "A strongly robotic or industrial synthesizer tone.",
+          "V2": "This music has a strongly robotic or industrial synthesizer tone.",
+          "V3": "A music recording with a strongly robotic or industrial synthesizer tone."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "An ambient synthesizer tone.",
+          "V2": "This music has an ambient synthesizer tone.",
+          "V3": "A music recording with an ambient synthesizer tone."
+        },
+        {
+          "value": 1.0,
+          "V1": "A strongly robotic or industrial synthesizer tone.",
+          "V2": "This music has a strongly robotic or industrial synthesizer tone.",
+          "V3": "A music recording with a strongly robotic or industrial synthesizer tone."
+        }
+      ]
+    },
+    {
+      "attribute": "Bass Guitar",
+      "category": "Instrumentation",
+      "definition": "Reflects the presence and dominance of a bass guitar.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No bass guitar.",
+          "V2": "This music has no bass guitar.",
+          "V3": "A music recording with no bass guitar."
+        },
+        {
+          "value": 0.25,
+          "V1": "Bass guitar in a minor role.",
+          "V2": "This music has bass guitar in a minor role.",
+          "V3": "A music recording with bass guitar in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Bass guitar in a supporting role.",
+          "V2": "This music has bass guitar in a supporting role.",
+          "V3": "A music recording with bass guitar in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Bass guitar in a prominent role.",
+          "V2": "This music has bass guitar in a prominent role.",
+          "V3": "A music recording with bass guitar in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Bass guitar in a dominant role.",
+          "V2": "This music has bass guitar in a dominant role.",
+          "V3": "A music recording with bass guitar in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No bass guitar.",
+          "V2": "This music has no bass guitar.",
+          "V3": "A music recording with no bass guitar."
+        },
+        {
+          "value": 1.0,
+          "V1": "Bass guitar in a dominant role.",
+          "V2": "This music has bass guitar in a dominant role.",
+          "V3": "A music recording with bass guitar in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Reed Instrument",
+      "category": "Instrumentation",
+      "definition": "Reflects the presence of reed instruments like saxophones or clarinets.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No reed instruments.",
+          "V2": "This music has no reed instruments.",
+          "V3": "A music recording with no reed instruments."
+        },
+        {
+          "value": 0.25,
+          "V1": "Reed instruments in a minor role.",
+          "V2": "This music has reed instruments in a minor role.",
+          "V3": "A music recording with reed instruments in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Reed instruments in a supporting role.",
+          "V2": "This music has reed instruments in a supporting role.",
+          "V3": "A music recording with reed instruments in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Reed instruments in a prominent role.",
+          "V2": "This music has reed instruments in a prominent role.",
+          "V3": "A music recording with reed instruments in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Reed instruments in a dominant role.",
+          "V2": "This music has reed instruments in a dominant role.",
+          "V3": "A music recording with reed instruments in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No reed instruments.",
+          "V2": "This music has no reed instruments.",
+          "V3": "A music recording with no reed instruments."
+        },
+        {
+          "value": 1.0,
+          "V1": "Reed instruments in a dominant role.",
+          "V2": "This music has reed instruments in a dominant role.",
+          "V3": "A music recording with reed instruments in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Angry Lyrics",
+      "category": "Lyrics",
+      "definition": "Measures the presence and dominance of angry lyrics in the song.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on anger.",
+          "V2": "This music has lyrics with no emphasis on anger.",
+          "V3": "A music recording with lyrics with no emphasis on anger."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slight emphasis on anger.",
+          "V2": "This music has lyrics with slight emphasis on anger.",
+          "V3": "A music recording with lyrics with slight emphasis on anger."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderate emphasis on anger.",
+          "V2": "This music has lyrics with moderate emphasis on anger.",
+          "V3": "A music recording with lyrics with moderate emphasis on anger."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with strong emphasis on anger.",
+          "V2": "This music has lyrics with strong emphasis on anger.",
+          "V3": "A music recording with lyrics with strong emphasis on anger."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on anger.",
+          "V2": "This music has lyrics with dominant emphasis on anger.",
+          "V3": "A music recording with lyrics with dominant emphasis on anger."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on anger.",
+          "V2": "This music has lyrics with no emphasis on anger.",
+          "V3": "A music recording with lyrics with no emphasis on anger."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on anger.",
+          "V2": "This music has lyrics with dominant emphasis on anger.",
+          "V3": "A music recording with lyrics with dominant emphasis on anger."
+        }
+      ]
+    },
+    {
+      "attribute": "Sad Lyrics",
+      "category": "Lyrics",
+      "definition": "Measures the presence and dominance of sad lyrics.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on sadness.",
+          "V2": "This music has lyrics with no emphasis on sadness.",
+          "V3": "A music recording with lyrics with no emphasis on sadness."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slight emphasis on sadness.",
+          "V2": "This music has lyrics with slight emphasis on sadness.",
+          "V3": "A music recording with lyrics with slight emphasis on sadness."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderate emphasis on sadness.",
+          "V2": "This music has lyrics with moderate emphasis on sadness.",
+          "V3": "A music recording with lyrics with moderate emphasis on sadness."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with strong emphasis on sadness.",
+          "V2": "This music has lyrics with strong emphasis on sadness.",
+          "V3": "A music recording with lyrics with strong emphasis on sadness."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on sadness.",
+          "V2": "This music has lyrics with dominant emphasis on sadness.",
+          "V3": "A music recording with lyrics with dominant emphasis on sadness."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on sadness.",
+          "V2": "This music has lyrics with no emphasis on sadness.",
+          "V3": "A music recording with lyrics with no emphasis on sadness."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on sadness.",
+          "V2": "This music has lyrics with dominant emphasis on sadness.",
+          "V3": "A music recording with lyrics with dominant emphasis on sadness."
+        }
+      ]
+    },
+    {
+      "attribute": "Happy/Joyful Lyrics",
+      "category": "Lyrics",
+      "definition": "Reflects the presence of happy or joyful lyrics.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on happiness or joy.",
+          "V2": "This music has lyrics with no emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with no emphasis on happiness or joy."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slight emphasis on happiness or joy.",
+          "V2": "This music has lyrics with slight emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with slight emphasis on happiness or joy."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderate emphasis on happiness or joy.",
+          "V2": "This music has lyrics with moderate emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with moderate emphasis on happiness or joy."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with strong emphasis on happiness or joy.",
+          "V2": "This music has lyrics with strong emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with strong emphasis on happiness or joy."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on happiness or joy.",
+          "V2": "This music has lyrics with dominant emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with dominant emphasis on happiness or joy."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on happiness or joy.",
+          "V2": "This music has lyrics with no emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with no emphasis on happiness or joy."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on happiness or joy.",
+          "V2": "This music has lyrics with dominant emphasis on happiness or joy.",
+          "V3": "A music recording with lyrics with dominant emphasis on happiness or joy."
+        }
+      ]
+    },
+    {
+      "attribute": "Humorous Lyrics",
+      "category": "Lyrics",
+      "definition": "Indicates the presence of humorous or funny lyrics.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on humor.",
+          "V2": "This music has lyrics with no emphasis on humor.",
+          "V3": "A music recording with lyrics with no emphasis on humor."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slight emphasis on humor.",
+          "V2": "This music has lyrics with slight emphasis on humor.",
+          "V3": "A music recording with lyrics with slight emphasis on humor."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderate emphasis on humor.",
+          "V2": "This music has lyrics with moderate emphasis on humor.",
+          "V3": "A music recording with lyrics with moderate emphasis on humor."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with strong emphasis on humor.",
+          "V2": "This music has lyrics with strong emphasis on humor.",
+          "V3": "A music recording with lyrics with strong emphasis on humor."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on humor.",
+          "V2": "This music has lyrics with dominant emphasis on humor.",
+          "V3": "A music recording with lyrics with dominant emphasis on humor."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on humor.",
+          "V2": "This music has lyrics with no emphasis on humor.",
+          "V3": "A music recording with lyrics with no emphasis on humor."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on humor.",
+          "V2": "This music has lyrics with dominant emphasis on humor.",
+          "V3": "A music recording with lyrics with dominant emphasis on humor."
+        }
+      ]
+    },
+    {
+      "attribute": "Love/Romance Lyrics",
+      "category": "Lyrics",
+      "definition": "Measures the presence of romantic or love‑themed lyrics.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on love or romance.",
+          "V2": "This music has lyrics with no emphasis on love or romance.",
+          "V3": "A music recording with lyrics with no emphasis on love or romance."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slight emphasis on love or romance.",
+          "V2": "This music has lyrics with slight emphasis on love or romance.",
+          "V3": "A music recording with lyrics with slight emphasis on love or romance."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderate emphasis on love or romance.",
+          "V2": "This music has lyrics with moderate emphasis on love or romance.",
+          "V3": "A music recording with lyrics with moderate emphasis on love or romance."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with strong emphasis on love or romance.",
+          "V2": "This music has lyrics with strong emphasis on love or romance.",
+          "V3": "A music recording with lyrics with strong emphasis on love or romance."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on love or romance.",
+          "V2": "This music has lyrics with dominant emphasis on love or romance.",
+          "V3": "A music recording with lyrics with dominant emphasis on love or romance."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on love or romance.",
+          "V2": "This music has lyrics with no emphasis on love or romance.",
+          "V3": "A music recording with lyrics with no emphasis on love or romance."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on love or romance.",
+          "V2": "This music has lyrics with dominant emphasis on love or romance.",
+          "V3": "A music recording with lyrics with dominant emphasis on love or romance."
+        }
+      ]
+    },
+    {
+      "attribute": "Social/Political Lyrics",
+      "category": "Lyrics",
+      "definition": "Indicates the presence of lyrics about social or political issues.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on social or political subjects.",
+          "V2": "This music has lyrics with no emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with no emphasis on social or political subjects."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slight emphasis on social or political subjects.",
+          "V2": "This music has lyrics with slight emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with slight emphasis on social or political subjects."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderate emphasis on social or political subjects.",
+          "V2": "This music has lyrics with moderate emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with moderate emphasis on social or political subjects."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with strong emphasis on social or political subjects.",
+          "V2": "This music has lyrics with strong emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with strong emphasis on social or political subjects."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on social or political subjects.",
+          "V2": "This music has lyrics with dominant emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with dominant emphasis on social or political subjects."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no emphasis on social or political subjects.",
+          "V2": "This music has lyrics with no emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with no emphasis on social or political subjects."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with dominant emphasis on social or political subjects.",
+          "V2": "This music has lyrics with dominant emphasis on social or political subjects.",
+          "V3": "A music recording with lyrics with dominant emphasis on social or political subjects."
+        }
+      ]
+    },
+    {
+      "attribute": "Abstract Lyrics",
+      "category": "Lyrics",
+      "definition": "Measures the presence of abstract or whimsical lyrics.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no abstract or whimsical content.",
+          "V2": "This music has lyrics with no abstract or whimsical content.",
+          "V3": "A music recording with lyrics with no abstract or whimsical content."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with slightly abstract or whimsical content.",
+          "V2": "This music has lyrics with slightly abstract or whimsical content.",
+          "V3": "A music recording with lyrics with slightly abstract or whimsical content."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderately abstract or whimsical content.",
+          "V2": "This music has lyrics with moderately abstract or whimsical content.",
+          "V3": "A music recording with lyrics with moderately abstract or whimsical content."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with very abstract or whimsical content.",
+          "V2": "This music has lyrics with very abstract or whimsical content.",
+          "V3": "A music recording with lyrics with very abstract or whimsical content."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with extremely abstract or whimsical content.",
+          "V2": "This music has lyrics with extremely abstract or whimsical content.",
+          "V3": "A music recording with lyrics with extremely abstract or whimsical content."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no abstract or whimsical content.",
+          "V2": "This music has lyrics with no abstract or whimsical content.",
+          "V3": "A music recording with lyrics with no abstract or whimsical content."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with extremely abstract or whimsical content.",
+          "V2": "This music has lyrics with extremely abstract or whimsical content.",
+          "V3": "A music recording with lyrics with extremely abstract or whimsical content."
+        }
+      ]
+    },
+    {
+      "attribute": "Explicit Lyrics",
+      "category": "Lyrics",
+      "definition": "Measures the explicitness of lyrics, from clean to very explicit.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no explicit content.",
+          "V2": "This music has lyrics with no explicit content.",
+          "V3": "A music recording with lyrics with no explicit content."
+        },
+        {
+          "value": 0.25,
+          "V1": "Lyrics with mildly explicit content.",
+          "V2": "This music has lyrics with mildly explicit content.",
+          "V3": "A music recording with lyrics with mildly explicit content."
+        },
+        {
+          "value": 0.5,
+          "V1": "Lyrics with moderately explicit content.",
+          "V2": "This music has lyrics with moderately explicit content.",
+          "V3": "A music recording with lyrics with moderately explicit content."
+        },
+        {
+          "value": 0.75,
+          "V1": "Lyrics with very explicit content.",
+          "V2": "This music has lyrics with very explicit content.",
+          "V3": "A music recording with lyrics with very explicit content."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with extremely explicit content.",
+          "V2": "This music has lyrics with extremely explicit content.",
+          "V3": "A music recording with lyrics with extremely explicit content."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Lyrics with no explicit content.",
+          "V2": "This music has lyrics with no explicit content.",
+          "V3": "A music recording with lyrics with no explicit content."
+        },
+        {
+          "value": 1.0,
+          "V1": "Lyrics with extremely explicit content.",
+          "V2": "This music has lyrics with extremely explicit content.",
+          "V3": "A music recording with lyrics with extremely explicit content."
+        }
+      ]
+    },
+    {
+      "attribute": "Live Recording",
+      "category": "Sonority",
+      "definition": "Indicates whether the song was recorded live or in a studio.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "A studio-recorded sound.",
+          "V2": "This music has a studio-recorded sound.",
+          "V3": "A music recording with a studio-recorded sound."
+        },
+        {
+          "value": 0.25,
+          "V1": "A slightly live-recorded sound.",
+          "V2": "This music has a slightly live-recorded sound.",
+          "V3": "A music recording with a slightly live-recorded sound."
+        },
+        {
+          "value": 0.5,
+          "V1": "A moderately live-recorded sound.",
+          "V2": "This music has a moderately live-recorded sound.",
+          "V3": "A music recording with a moderately live-recorded sound."
+        },
+        {
+          "value": 0.75,
+          "V1": "A strongly live-recorded sound.",
+          "V2": "This music has a strongly live-recorded sound.",
+          "V3": "A music recording with a strongly live-recorded sound."
+        },
+        {
+          "value": 1.0,
+          "V1": "An unmistakably live-recorded sound.",
+          "V2": "This music has an unmistakably live-recorded sound.",
+          "V3": "A music recording with an unmistakably live-recorded sound."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "A studio-recorded sound.",
+          "V2": "This music has a studio-recorded sound.",
+          "V3": "A music recording with a studio-recorded sound."
+        },
+        {
+          "value": 1.0,
+          "V1": "An unmistakably live-recorded sound.",
+          "V2": "This music has an unmistakably live-recorded sound.",
+          "V3": "A music recording with an unmistakably live-recorded sound."
+        }
+      ]
+    },
+    {
+      "attribute": "Audio Production",
+      "category": "Sonority",
+      "definition": "Measures the quality of the audio production, from poor to excellent.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "Very poor production quality.",
+          "V2": "This music has very poor production quality.",
+          "V3": "A music recording with very poor production quality."
+        },
+        {
+          "value": 0.25,
+          "V1": "Poor production quality.",
+          "V2": "This music has poor production quality.",
+          "V3": "A music recording with poor production quality."
+        },
+        {
+          "value": 0.5,
+          "V1": "Fair production quality.",
+          "V2": "This music has fair production quality.",
+          "V3": "A music recording with fair production quality."
+        },
+        {
+          "value": 0.75,
+          "V1": "Good production quality.",
+          "V2": "This music has good production quality.",
+          "V3": "A music recording with good production quality."
+        },
+        {
+          "value": 1.0,
+          "V1": "Excellent production quality.",
+          "V2": "This music has excellent production quality.",
+          "V3": "A music recording with excellent production quality."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "Very poor production quality.",
+          "V2": "This music has very poor production quality.",
+          "V3": "A music recording with very poor production quality."
+        },
+        {
+          "value": 1.0,
+          "V1": "Excellent production quality.",
+          "V2": "This music has excellent production quality.",
+          "V3": "A music recording with excellent production quality."
+        }
+      ]
+    },
+    {
+      "attribute": "Aural Intensity",
+      "category": "Sonority",
+      "definition": "Measures the song’s overall loudness or softness.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "A very soft overall sound.",
+          "V2": "This music has a very soft overall sound.",
+          "V3": "A music recording with a very soft overall sound."
+        },
+        {
+          "value": 0.25,
+          "V1": "A soft overall sound.",
+          "V2": "This music has a soft overall sound.",
+          "V3": "A music recording with a soft overall sound."
+        },
+        {
+          "value": 0.5,
+          "V1": "An overall sound of moderate loudness.",
+          "V2": "This music has an overall sound of moderate loudness.",
+          "V3": "A music recording with an overall sound of moderate loudness."
+        },
+        {
+          "value": 0.75,
+          "V1": "A loud overall sound.",
+          "V2": "This music has a loud overall sound.",
+          "V3": "A music recording with a loud overall sound."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very loud overall sound.",
+          "V2": "This music has a very loud overall sound.",
+          "V3": "A music recording with a very loud overall sound."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "A very soft overall sound.",
+          "V2": "This music has a very soft overall sound.",
+          "V3": "A music recording with a very soft overall sound."
+        },
+        {
+          "value": 1.0,
+          "V1": "A very loud overall sound.",
+          "V2": "This music has a very loud overall sound.",
+          "V3": "A music recording with a very loud overall sound."
+        }
+      ]
+    },
+    {
+      "attribute": "Acoustic Sonority",
+      "category": "Sonority",
+      "definition": "Indicates the presence of acoustic instruments or voices.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No acoustic instruments or voices.",
+          "V2": "This music has no acoustic instruments or voices.",
+          "V3": "A music recording with no acoustic instruments or voices."
+        },
+        {
+          "value": 0.25,
+          "V1": "Acoustic instruments or voices in a minor role.",
+          "V2": "This music has acoustic instruments or voices in a minor role.",
+          "V3": "A music recording with acoustic instruments or voices in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Acoustic instruments or voices in a supporting role.",
+          "V2": "This music has acoustic instruments or voices in a supporting role.",
+          "V3": "A music recording with acoustic instruments or voices in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Acoustic instruments or voices in a prominent role.",
+          "V2": "This music has acoustic instruments or voices in a prominent role.",
+          "V3": "A music recording with acoustic instruments or voices in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Acoustic instruments or voices in a dominant role.",
+          "V2": "This music has acoustic instruments or voices in a dominant role.",
+          "V3": "A music recording with acoustic instruments or voices in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No acoustic instruments or voices.",
+          "V2": "This music has no acoustic instruments or voices.",
+          "V3": "A music recording with no acoustic instruments or voices."
+        },
+        {
+          "value": 1.0,
+          "V1": "Acoustic instruments or voices in a dominant role.",
+          "V2": "This music has acoustic instruments or voices in a dominant role.",
+          "V3": "A music recording with acoustic instruments or voices in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Electric Sonority",
+      "category": "Sonority",
+      "definition": "Measures the presence of electric instruments.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No electric instruments.",
+          "V2": "This music has no electric instruments.",
+          "V3": "A music recording with no electric instruments."
+        },
+        {
+          "value": 0.25,
+          "V1": "Electric instruments in a minor role.",
+          "V2": "This music has electric instruments in a minor role.",
+          "V3": "A music recording with electric instruments in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Electric instruments in a supporting role.",
+          "V2": "This music has electric instruments in a supporting role.",
+          "V3": "A music recording with electric instruments in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Electric instruments in a prominent role.",
+          "V2": "This music has electric instruments in a prominent role.",
+          "V3": "A music recording with electric instruments in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Electric instruments in a dominant role.",
+          "V2": "This music has electric instruments in a dominant role.",
+          "V3": "A music recording with electric instruments in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No electric instruments.",
+          "V2": "This music has no electric instruments.",
+          "V3": "A music recording with no electric instruments."
+        },
+        {
+          "value": 1.0,
+          "V1": "Electric instruments in a dominant role.",
+          "V2": "This music has electric instruments in a dominant role.",
+          "V3": "A music recording with electric instruments in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Synthetic Sonority",
+      "category": "Sonority",
+      "definition": "Reflects the presence of synthetic instruments like synthesizers.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No synthetic instruments.",
+          "V2": "This music has no synthetic instruments.",
+          "V3": "A music recording with no synthetic instruments."
+        },
+        {
+          "value": 0.25,
+          "V1": "Synthetic instruments in a minor role.",
+          "V2": "This music has synthetic instruments in a minor role.",
+          "V3": "A music recording with synthetic instruments in a minor role."
+        },
+        {
+          "value": 0.5,
+          "V1": "Synthetic instruments in a supporting role.",
+          "V2": "This music has synthetic instruments in a supporting role.",
+          "V3": "A music recording with synthetic instruments in a supporting role."
+        },
+        {
+          "value": 0.75,
+          "V1": "Synthetic instruments in a prominent role.",
+          "V2": "This music has synthetic instruments in a prominent role.",
+          "V3": "A music recording with synthetic instruments in a prominent role."
+        },
+        {
+          "value": 1.0,
+          "V1": "Synthetic instruments in a dominant role.",
+          "V2": "This music has synthetic instruments in a dominant role.",
+          "V3": "A music recording with synthetic instruments in a dominant role."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No synthetic instruments.",
+          "V2": "This music has no synthetic instruments.",
+          "V3": "A music recording with no synthetic instruments."
+        },
+        {
+          "value": 1.0,
+          "V1": "Synthetic instruments in a dominant role.",
+          "V2": "This music has synthetic instruments in a dominant role.",
+          "V3": "A music recording with synthetic instruments in a dominant role."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Lead Vocal",
+      "category": "Composition",
+      "definition": "Reflects the importance of lead vocals to the overall track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the lead vocal.",
+          "V2": "This music has no emphasis on the lead vocal.",
+          "V3": "A music recording with no emphasis on the lead vocal."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the lead vocal.",
+          "V2": "This music has slight emphasis on the lead vocal.",
+          "V3": "A music recording with slight emphasis on the lead vocal."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the lead vocal.",
+          "V2": "This music has moderate emphasis on the lead vocal.",
+          "V3": "A music recording with moderate emphasis on the lead vocal."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the lead vocal.",
+          "V2": "This music has strong emphasis on the lead vocal.",
+          "V3": "A music recording with strong emphasis on the lead vocal."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the lead vocal.",
+          "V2": "This music has dominant emphasis on the lead vocal.",
+          "V3": "A music recording with dominant emphasis on the lead vocal."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the lead vocal.",
+          "V2": "This music has no emphasis on the lead vocal.",
+          "V3": "A music recording with no emphasis on the lead vocal."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the lead vocal.",
+          "V2": "This music has dominant emphasis on the lead vocal.",
+          "V3": "A music recording with dominant emphasis on the lead vocal."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Lyrics",
+      "category": "Composition",
+      "definition": "Measures the importance of lyrics in the overall track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the lyrics.",
+          "V2": "This music has no emphasis on the lyrics.",
+          "V3": "A music recording with no emphasis on the lyrics."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the lyrics.",
+          "V2": "This music has slight emphasis on the lyrics.",
+          "V3": "A music recording with slight emphasis on the lyrics."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the lyrics.",
+          "V2": "This music has moderate emphasis on the lyrics.",
+          "V3": "A music recording with moderate emphasis on the lyrics."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the lyrics.",
+          "V2": "This music has strong emphasis on the lyrics.",
+          "V3": "A music recording with strong emphasis on the lyrics."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the lyrics.",
+          "V2": "This music has dominant emphasis on the lyrics.",
+          "V3": "A music recording with dominant emphasis on the lyrics."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the lyrics.",
+          "V2": "This music has no emphasis on the lyrics.",
+          "V3": "A music recording with no emphasis on the lyrics."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the lyrics.",
+          "V2": "This music has dominant emphasis on the lyrics.",
+          "V3": "A music recording with dominant emphasis on the lyrics."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Melody",
+      "category": "Composition",
+      "definition": "Indicates the importance of melody in the track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the melody.",
+          "V2": "This music has no emphasis on the melody.",
+          "V3": "A music recording with no emphasis on the melody."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the melody.",
+          "V2": "This music has slight emphasis on the melody.",
+          "V3": "A music recording with slight emphasis on the melody."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the melody.",
+          "V2": "This music has moderate emphasis on the melody.",
+          "V3": "A music recording with moderate emphasis on the melody."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the melody.",
+          "V2": "This music has strong emphasis on the melody.",
+          "V3": "A music recording with strong emphasis on the melody."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the melody.",
+          "V2": "This music has dominant emphasis on the melody.",
+          "V3": "A music recording with dominant emphasis on the melody."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the melody.",
+          "V2": "This music has no emphasis on the melody.",
+          "V3": "A music recording with no emphasis on the melody."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the melody.",
+          "V2": "This music has dominant emphasis on the melody.",
+          "V3": "A music recording with dominant emphasis on the melody."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Vocal Accompaniment",
+      "category": "Composition",
+      "definition": "Reflects the importance of backing vocals in the track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the backing vocals.",
+          "V2": "This music has no emphasis on the backing vocals.",
+          "V3": "A music recording with no emphasis on the backing vocals."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the backing vocals.",
+          "V2": "This music has slight emphasis on the backing vocals.",
+          "V3": "A music recording with slight emphasis on the backing vocals."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the backing vocals.",
+          "V2": "This music has moderate emphasis on the backing vocals.",
+          "V3": "A music recording with moderate emphasis on the backing vocals."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the backing vocals.",
+          "V2": "This music has strong emphasis on the backing vocals.",
+          "V3": "A music recording with strong emphasis on the backing vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the backing vocals.",
+          "V2": "This music has dominant emphasis on the backing vocals.",
+          "V3": "A music recording with dominant emphasis on the backing vocals."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the backing vocals.",
+          "V2": "This music has no emphasis on the backing vocals.",
+          "V3": "A music recording with no emphasis on the backing vocals."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the backing vocals.",
+          "V2": "This music has dominant emphasis on the backing vocals.",
+          "V3": "A music recording with dominant emphasis on the backing vocals."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Rhythmic Groove",
+      "category": "Composition",
+      "definition": "Indicates how important the rhythmic groove is to the track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the rhythmic groove.",
+          "V2": "This music has no emphasis on the rhythmic groove.",
+          "V3": "A music recording with no emphasis on the rhythmic groove."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the rhythmic groove.",
+          "V2": "This music has slight emphasis on the rhythmic groove.",
+          "V3": "A music recording with slight emphasis on the rhythmic groove."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the rhythmic groove.",
+          "V2": "This music has moderate emphasis on the rhythmic groove.",
+          "V3": "A music recording with moderate emphasis on the rhythmic groove."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the rhythmic groove.",
+          "V2": "This music has strong emphasis on the rhythmic groove.",
+          "V3": "A music recording with strong emphasis on the rhythmic groove."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the rhythmic groove.",
+          "V2": "This music has dominant emphasis on the rhythmic groove.",
+          "V3": "A music recording with dominant emphasis on the rhythmic groove."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the rhythmic groove.",
+          "V2": "This music has no emphasis on the rhythmic groove.",
+          "V3": "A music recording with no emphasis on the rhythmic groove."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the rhythmic groove.",
+          "V2": "This music has dominant emphasis on the rhythmic groove.",
+          "V3": "A music recording with dominant emphasis on the rhythmic groove."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Musical Arrangements",
+      "category": "Composition",
+      "definition": "Reflects the importance of the arrangement and orchestration.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the arrangement and orchestration.",
+          "V2": "This music has no emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with no emphasis on the arrangement and orchestration."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the arrangement and orchestration.",
+          "V2": "This music has slight emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with slight emphasis on the arrangement and orchestration."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the arrangement and orchestration.",
+          "V2": "This music has moderate emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with moderate emphasis on the arrangement and orchestration."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the arrangement and orchestration.",
+          "V2": "This music has strong emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with strong emphasis on the arrangement and orchestration."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the arrangement and orchestration.",
+          "V2": "This music has dominant emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with dominant emphasis on the arrangement and orchestration."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the arrangement and orchestration.",
+          "V2": "This music has no emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with no emphasis on the arrangement and orchestration."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the arrangement and orchestration.",
+          "V2": "This music has dominant emphasis on the arrangement and orchestration.",
+          "V3": "A music recording with dominant emphasis on the arrangement and orchestration."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Form",
+      "category": "Composition",
+      "definition": "Measures the importance of the song’s form or structure.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the musical form.",
+          "V2": "This music has no emphasis on the musical form.",
+          "V3": "A music recording with no emphasis on the musical form."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the musical form.",
+          "V2": "This music has slight emphasis on the musical form.",
+          "V3": "A music recording with slight emphasis on the musical form."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the musical form.",
+          "V2": "This music has moderate emphasis on the musical form.",
+          "V3": "A music recording with moderate emphasis on the musical form."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the musical form.",
+          "V2": "This music has strong emphasis on the musical form.",
+          "V3": "A music recording with strong emphasis on the musical form."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the musical form.",
+          "V2": "This music has dominant emphasis on the musical form.",
+          "V3": "A music recording with dominant emphasis on the musical form."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the musical form.",
+          "V2": "This music has no emphasis on the musical form.",
+          "V3": "A music recording with no emphasis on the musical form."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the musical form.",
+          "V2": "This music has dominant emphasis on the musical form.",
+          "V3": "A music recording with dominant emphasis on the musical form."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Riffs",
+      "category": "Composition",
+      "definition": "Reflects the importance of instrumental riffs in the track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the instrumental riffs.",
+          "V2": "This music has no emphasis on the instrumental riffs.",
+          "V3": "A music recording with no emphasis on the instrumental riffs."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the instrumental riffs.",
+          "V2": "This music has slight emphasis on the instrumental riffs.",
+          "V3": "A music recording with slight emphasis on the instrumental riffs."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the instrumental riffs.",
+          "V2": "This music has moderate emphasis on the instrumental riffs.",
+          "V3": "A music recording with moderate emphasis on the instrumental riffs."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the instrumental riffs.",
+          "V2": "This music has strong emphasis on the instrumental riffs.",
+          "V3": "A music recording with strong emphasis on the instrumental riffs."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the instrumental riffs.",
+          "V2": "This music has dominant emphasis on the instrumental riffs.",
+          "V3": "A music recording with dominant emphasis on the instrumental riffs."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the instrumental riffs.",
+          "V2": "This music has no emphasis on the instrumental riffs.",
+          "V3": "A music recording with no emphasis on the instrumental riffs."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the instrumental riffs.",
+          "V2": "This music has dominant emphasis on the instrumental riffs.",
+          "V3": "A music recording with dominant emphasis on the instrumental riffs."
+        }
+      ]
+    },
+    {
+      "attribute": "Focus on Performance",
+      "category": "Composition",
+      "definition": "Measures the importance of instrumental performance in the track.",
+      "five_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the instrumental performance.",
+          "V2": "This music has no emphasis on the instrumental performance.",
+          "V3": "A music recording with no emphasis on the instrumental performance."
+        },
+        {
+          "value": 0.25,
+          "V1": "Slight emphasis on the instrumental performance.",
+          "V2": "This music has slight emphasis on the instrumental performance.",
+          "V3": "A music recording with slight emphasis on the instrumental performance."
+        },
+        {
+          "value": 0.5,
+          "V1": "Moderate emphasis on the instrumental performance.",
+          "V2": "This music has moderate emphasis on the instrumental performance.",
+          "V3": "A music recording with moderate emphasis on the instrumental performance."
+        },
+        {
+          "value": 0.75,
+          "V1": "Strong emphasis on the instrumental performance.",
+          "V2": "This music has strong emphasis on the instrumental performance.",
+          "V3": "A music recording with strong emphasis on the instrumental performance."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the instrumental performance.",
+          "V2": "This music has dominant emphasis on the instrumental performance.",
+          "V3": "A music recording with dominant emphasis on the instrumental performance."
+        }
+      ],
+      "two_point": [
+        {
+          "value": 0.0,
+          "V1": "No emphasis on the instrumental performance.",
+          "V2": "This music has no emphasis on the instrumental performance.",
+          "V3": "A music recording with no emphasis on the instrumental performance."
+        },
+        {
+          "value": 1.0,
+          "V1": "Dominant emphasis on the instrumental performance.",
+          "V2": "This music has dominant emphasis on the instrumental performance.",
+          "V3": "A music recording with dominant emphasis on the instrumental performance."
+        }
+      ]
+    }
+  ],
+  "definition_status": "verbatim_table_2",
+  "definition_source": "https://transactions.ismir.net/articles/10.5334/tismir.236",
+  "version": "1.0"
+}

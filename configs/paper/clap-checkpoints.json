@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "source_code_repository": "https://github.com/LAION-AI/CLAP",
+  "source_code_revision": "1fd4c37df5ffbfcfbad5415c170bc66cf94c9994",
+  "artifact_repository": "lukewys/laion_clap",
+  "checkpoints": [
+    {
+      "checkpoint_id": "music_audioset",
+      "filename": "music_audioset_epoch_15_esc_90.14.pt",
+      "checkpoint_digest": "fae3e9c087f2909c28a09dc31c8dfcdacbc42ba44c70e972b58c1bd1caf6dedd",
+      "architecture": "HTSAT-base",
+      "artifact_revision": "4226474e38defca6fc9272a7848bb7b0355ccd7a",
+      "artifact_repository": "lukewys/laion_clap"
+    },
+    {
+      "checkpoint_id": "music_speech",
+      "filename": "music_speech_epoch_15_esc_89.25.pt",
+      "checkpoint_digest": "a27dfbd00d96781020d83044136f084343edab799d2657ef3cfe5c4f2222bb28",
+      "architecture": "HTSAT-base",
+      "artifact_revision": "b3708341862f581175dba5c356a4ebf74a9b6651",
+      "artifact_repository": "lukewys/laion_clap"
+    },
+    {
+      "checkpoint_id": "music_speech_audioset",
+      "filename": "music_speech_audioset_epoch_15_esc_89.98.pt",
+      "checkpoint_digest": "51c68f12f9d7ea25fdaaccf741ec7f81e93ee594455410f3bca4f47f88d8e006",
+      "architecture": "HTSAT-base",
+      "artifact_revision": "4226474e38defca6fc9272a7848bb7b0355ccd7a",
+      "artifact_repository": "lukewys/laion_clap"
+    },
+    {
+      "checkpoint_id": "general_630k",
+      "filename": "630k-audioset-best.pt",
+      "checkpoint_digest": "8053c9775516af2f4902e1e8281e356cc1bf7a85e8b761908170767b77c3f037",
+      "architecture": "HTSAT-tiny",
+      "artifact_revision": "bc020633ac5bc0bb364febd3b97401ca42816cea",
+      "artifact_repository": "lukewys/laion_clap"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+scenario,method,budget,rmse,sd,draws
+paper-v1-new-category-vocals,Support mean,8,0.19695533164861195,0.005544939339228755,8
+paper-v1-new-category-vocals,CLAP regression,8,0.20893190294597036,0.011692276549983192,8
+paper-v1-new-category-vocals,CLAP head,8,0.1938851717800397,0.00410776662896709,8
+paper-v1-new-category-vocals,CNN head,8,0.19959373780258088,0.007720157318925781,8
+paper-v1-new-category-vocals,CNN deep,8,0.20212479030347696,0.008815886443399685,8
+paper-v1-new-category-vocals,Support mean,32,0.19124484787141904,0.0020972568443249056,8
+paper-v1-new-category-vocals,CLAP regression,32,0.1920310884576224,0.002528742949871234,8
+paper-v1-new-category-vocals,CLAP head,32,0.1875531822408748,0.003932046198750797,8
+paper-v1-new-category-vocals,CNN head,32,0.1878307848304204,0.0015916180864600526,8
+paper-v1-new-category-vocals,CNN deep,32,0.18818321349210682,0.0021682449779113536,8
+paper-v1-new-category-vocals,Support mean,128,0.18829772163948597,0.0004847350055788736,8
+paper-v1-new-category-vocals,CLAP regression,128,0.18681409198030796,0.0006299576335659882,8
+paper-v1-new-category-vocals,CLAP head,128,0.1751402086437314,0.0013916904893595857,8
+paper-v1-new-category-vocals,CNN head,128,0.1778402897003074,0.0014332674889063497,8
+paper-v1-new-category-vocals,CNN deep,128,0.17707824283572354,0.0014082588472503037,8
+paper-v1-new-category-vocals,CLAP zero-shot,0,0.22044489865417746,,1
+paper-v1-new-category-vocals,MF zero-shot,0,0.20873046567748535,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,0.17320105327018195,,1
+paper-v1-mixed-one-per-category,Support mean,8,0.23933762914976014,0.013059324654364263,8
+paper-v1-mixed-one-per-category,CLAP regression,8,0.23777366362714947,0.007574418312419087,8
+paper-v1-mixed-one-per-category,CLAP head,8,0.22289905665845142,0.014946683636355292,8
+paper-v1-mixed-one-per-category,CNN head,8,0.2103943024391725,0.017772662429696665,8
+paper-v1-mixed-one-per-category,CNN deep,8,0.21567778511399335,0.015949192898523888,8
+paper-v1-mixed-one-per-category,Support mean,32,0.22643254112993733,0.0010806944377557467,8
+paper-v1-mixed-one-per-category,CLAP regression,32,0.2184199943779031,0.0037048887800565193,8
+paper-v1-mixed-one-per-category,CLAP head,32,0.18815244334038728,0.0032700992884209393,8
+paper-v1-mixed-one-per-category,CNN head,32,0.18791341994741323,0.002934763228234486,8
+paper-v1-mixed-one-per-category,CNN deep,32,0.18329894291852966,0.0029232198712971515,8
+paper-v1-mixed-one-per-category,Support mean,128,0.22389143709770634,0.0004303794635640248,8
+paper-v1-mixed-one-per-category,CLAP regression,128,0.21233544471605897,0.0010770127755417873,8
+paper-v1-mixed-one-per-category,CLAP head,128,0.1769713213095706,0.0020972265149840014,8
+paper-v1-mixed-one-per-category,CNN head,128,0.17120492706728477,0.0017177779620684435,8
+paper-v1-mixed-one-per-category,CNN deep,128,0.17065902103376396,0.0017277835422016626,8
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,0.26069139324927665,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,0.25237414253936713,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,0.16683219730261797,,1

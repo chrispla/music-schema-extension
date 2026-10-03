@@ -1,0 +1,168 @@
+{
+  "cnn_base": {
+    "architecture": "ShortChunkCNN",
+    "sample_rate": 16000,
+    "window_samples": 59049,
+    "learning_rates": [
+      0.0001,
+      0.0003
+    ],
+    "selected_learning_rate": 0.0003,
+    "seed": 17,
+    "batch_size": 64,
+    "epochs": 200,
+    "warmup_epochs": 5,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "gradient_clip": 5,
+    "validation": "ten_uniform_crops_raw_prediction_average",
+    "stopping_cohort": "cnn_stopping_validation",
+    "training": "one_hash_sampled_random_crop_per_recording_per_epoch"
+  },
+  "cnn_adaptation": {
+    "depth_candidates": [
+      1,
+      4,
+      7
+    ],
+    "replay_candidates": [
+      0,
+      256
+    ],
+    "learning_rates": [
+      1e-05,
+      3e-05
+    ],
+    "duration_candidates": [
+      25,
+      100,
+      200
+    ],
+    "selected": {
+      "depth": 1,
+      "replay": 256,
+      "learning_rate": 1e-05,
+      "target_head_rate_multiplier": 10,
+      "updates": {
+        "8": 25,
+        "32": 25,
+        "128": 200
+      }
+    },
+    "training": "random_choice_from_fixed_ten_crop_bank",
+    "validation": "ten_uniform_crops",
+    "selection_weighting": [
+      51,
+      7
+    ],
+    "initializer_penalties": {
+      "E1": {
+        "8": 1,
+        "32": 1,
+        "128": 0.1
+      },
+      "E2": {
+        "8": 10,
+        "32": 1,
+        "128": 0.1
+      }
+    }
+  },
+  "frozen": {
+    "clap_checkpoint": "general_630k",
+    "clap_penalties": {
+      "8": 0.1,
+      "32": 0.01,
+      "128": 0.01
+    },
+    "cnn_penalties": {
+      "8": 1,
+      "32": 1,
+      "128": 0.1
+    },
+    "fit": "recording_mean_features_equal_recording_weight",
+    "mean_clap_renormalized": false,
+    "clap_lambda_grid": [
+      0,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1
+    ],
+    "cnn_lambda_grid": [
+      0,
+      0.0001,
+      0.001,
+      0.01,
+      0.1,
+      1,
+      10,
+      100,
+      1000
+    ]
+  },
+  "clap_zero_shot": {
+    "checkpoint": "music_speech_audioset",
+    "bank": "original",
+    "style": "V3",
+    "anchors": 5,
+    "temperature": 0.07,
+    "order": "window-normalize-softmax-expectation-recording-average",
+    "temperature_grid": [
+      0.01,
+      0.03,
+      0.07,
+      0.1,
+      0.2,
+      0.5,
+      1
+    ]
+  },
+  "clap_regression": {
+    "checkpoint": "music_audioset",
+    "bank": "original",
+    "style": "V2",
+    "family": "endpoint_difference",
+    "penalty": 0,
+    "intercept": true,
+    "candidate_grid": {
+      "checkpoints": [
+        "music_audioset",
+        "music_speech",
+        "music_speech_audioset",
+        "general_630k"
+      ],
+      "banks": [
+        "original",
+        "affirmative"
+      ],
+      "styles": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "families": [
+        "endpoint_difference",
+        "two",
+        "five"
+      ]
+    }
+  },
+  "music_flamingo": {
+    "repository": "nvidia/music-flamingo-hf",
+    "revision": "35a2c9071753ee075b0f7fc2fd81151c21389530",
+    "candidate_prompts": [
+      "numeric_definition",
+      "numeric_anchors3",
+      "probability_anchors2",
+      "probability_anchors5"
+    ],
+    "selected": "probability_anchors5",
+    "temperature": 1,
+    "maximum_audio_seconds": 600,
+    "native_window_seconds": 30,
+    "recording_answers": 1,
+    "selected_numeric": "numeric_definition"
+  }
+}

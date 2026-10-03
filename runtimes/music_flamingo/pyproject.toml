@@ -1,0 +1,16 @@
+[project]
+name = "music-flamingo-runtime"
+version = "0.1.0"
+requires-python = ">=3.10,<3.11"
+dependencies = [
+  "accelerate>=1.10",
+  "librosa>=0.11",
+  "numpy>=1.26,<2",
+  "pyarrow>=16",
+  "soundfile>=0.13",
+  "torch==2.5.1",
+  "transformers==5.15.1",
+]
+
+[tool.uv]
+package = false

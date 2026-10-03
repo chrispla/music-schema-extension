@@ -1,0 +1,24 @@
+{
+  "upstream_repository": "https://github.com/minzwon/sota-music-tagging-models",
+  "upstream_commit": "36aa13b7205ff156cf4dcab60fd69957da453151",
+  "upstream_files": {
+    "training/model.py": "e9cef722963409c081554ea32a0d71448afa8d7246a78d05baec48e8130ea0c0",
+    "training/modules.py": "100325f9791a7cb6ec68abc60b7e4abc0f3f6061adf868eb00b20d34e5965deb",
+    "LICENSE": "d9deb5c264972ad48dc96d09ce648d1e026df7489705b5067fda0d9be6916355"
+  },
+  "vendored_surface": [
+    "training.model.ShortChunkCNN",
+    "training.modules.Conv_2d"
+  ],
+  "vendored_snapshot_sha256": "3af7dd94665fdf76cb0761b169200824b579b4c7e7ae8bd6ee42dcf83a9a97fa",
+  "adapted_model_sha256": "291213bff4f3b006b53343c05580fe12a6e4cd5131d5b44ecb8a51be7d43d371",
+  "local_changes": [
+    "Split the seven convolution blocks into an encoder feature surface.",
+    "Expose the pooled 512-dimensional encoder representation.",
+    "Expose the dense1 -> BatchNorm -> ReLU -> Dropout(0.5) regression trunk.",
+    "Replace the sigmoid 50-tag classifier with 51 unbounded scalar outputs.",
+    "Initialize all encoder and head parameters randomly.",
+    "Make all torchaudio frontend defaults explicit."
+  ],
+  "model_id": "minzwon_short_chunk_cnn_random"
+}
