@@ -1,0 +1,253 @@
+scenario,method,budget,attribute,rmse,sd,draws
+paper-v1-new-category-vocals,Support mean,8,Vocal Register,0.17655065192635097,0.0060737233689524195,8
+paper-v1-new-category-vocals,Support mean,8,Vocal Timbre Thin to Full,0.1437679980188999,0.005547300325146858,8
+paper-v1-new-category-vocals,Support mean,8,Vocal Breathiness,0.2038572342750889,0.01032057438638141,8
+paper-v1-new-category-vocals,Support mean,8,Vocal Smoothness,0.2049051093372994,0.008969313672728877,8
+paper-v1-new-category-vocals,Support mean,8,Vocal Grittiness,0.200160455542316,0.0072938371770384135,8
+paper-v1-new-category-vocals,Support mean,8,Vocal Nasality,0.20250747544989398,0.015120431363168398,8
+paper-v1-new-category-vocals,Support mean,8,Vocal Accompaniment,0.24693839707640175,0.020377742943378303,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Register,0.1786461302326937,0.006803046505967041,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Timbre Thin to Full,0.17087220247078838,0.02982084689928041,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Breathiness,0.20692145063870854,0.015009309596743646,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Smoothness,0.2219135163748011,0.0295543422246875,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Grittiness,0.21395439772778158,0.01947100520129128,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Nasality,0.21398075872790764,0.023058994508057817,8
+paper-v1-new-category-vocals,CLAP regression,8,Vocal Accompaniment,0.2562348644491112,0.02369039028646673,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Register,0.17387252484523372,0.004161847627530694,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Timbre Thin to Full,0.14272769092760232,0.004803492202271706,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Breathiness,0.1967451676369799,0.008001954609464379,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Smoothness,0.20024729734913074,0.005024673032533223,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Grittiness,0.19979344763817208,0.007638314664931922,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Nasality,0.2021133549310331,0.019074628716416592,8
+paper-v1-new-category-vocals,CLAP head,8,Vocal Accompaniment,0.24169671913212593,0.013369110651639598,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Register,0.18085665942780804,0.01319758358191269,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Timbre Thin to Full,0.14783685848018271,0.006222307932860976,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Breathiness,0.20075091911234122,0.011297405241506268,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Smoothness,0.2085329437374074,0.013760120042826233,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Grittiness,0.2073533552502143,0.010698551192536227,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Nasality,0.20479892585140552,0.022102627854703856,8
+paper-v1-new-category-vocals,CNN head,8,Vocal Accompaniment,0.24702650275870686,0.019668100118357873,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Register,0.18222967296339052,0.013517974931234513,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Timbre Thin to Full,0.15136763968866151,0.009287097407138747,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Breathiness,0.20353507653252156,0.014768385975053287,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Smoothness,0.21260348589394834,0.018828608883935796,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Grittiness,0.21027959061080753,0.012255401776470269,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Nasality,0.20689236287158727,0.023753970061205675,8
+paper-v1-new-category-vocals,CNN deep,8,Vocal Accompaniment,0.2479657035634217,0.020183912611609095,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Register,0.1749023638456909,0.0029221631860832788,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Timbre Thin to Full,0.1378977578505878,0.002696606576342628,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Breathiness,0.20008268077799085,0.0030611800151418107,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Smoothness,0.20007739954704157,0.002303306579433457,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Grittiness,0.19887812180762662,0.0049590046623038085,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Nasality,0.18700249472129318,0.004678121566239339,8
+paper-v1-new-category-vocals,Support mean,32,Vocal Accompaniment,0.239873115285879,0.007021050283967989,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Register,0.17741501208528263,0.0055548961289376576,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Timbre Thin to Full,0.14307557490927306,0.0062651580548958585,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Breathiness,0.1979802413571242,0.004902650089534908,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Smoothness,0.19732170011444808,0.004623478836167639,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Grittiness,0.20161267221964174,0.006369105548385279,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Nasality,0.18786202312464742,0.0051162757306417546,8
+paper-v1-new-category-vocals,CLAP regression,32,Vocal Accompaniment,0.23895039539293944,0.00736547134203658,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Register,0.16616358658469768,0.0049968144920825314,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Timbre Thin to Full,0.13977232831693304,0.005806899088070758,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Breathiness,0.19461248738560533,0.007084366196394867,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Smoothness,0.19683341962860526,0.008892671784449538,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Grittiness,0.19524598426198378,0.008483418506503956,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Nasality,0.18989593576655311,0.0034793604466858818,8
+paper-v1-new-category-vocals,CLAP head,32,Vocal Accompaniment,0.23034853374174508,0.008998997890468619,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Register,0.1712155830057061,0.0037784487713280264,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Timbre Thin to Full,0.13810515242208282,0.0026547027839652843,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Breathiness,0.19168868199223704,0.003736704416173239,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Smoothness,0.1958550468312474,0.005247969893390351,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Grittiness,0.19629930951878152,0.004493266501049495,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Nasality,0.18421556888741789,0.00516800338745995,8
+paper-v1-new-category-vocals,CNN head,32,Vocal Accompaniment,0.23743615115546973,0.007093333618575822,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Register,0.17140738557162352,0.005622797712531108,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Timbre Thin to Full,0.13860729274960798,0.0033587697363064977,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Breathiness,0.19227238259188562,0.004348199975424339,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Smoothness,0.19586143630218933,0.007961115168272194,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Grittiness,0.1963545965427566,0.006017654635540815,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Nasality,0.1855745919758374,0.005106486878759533,8
+paper-v1-new-category-vocals,CNN deep,32,Vocal Accompaniment,0.23720480871084704,0.007645251448351293,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Register,0.17302398542201947,0.0012241047213465,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Timbre Thin to Full,0.13536701700763612,0.0006102255380472708,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Breathiness,0.1969184667578965,0.0005423490598426152,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Smoothness,0.19854324325803813,0.0007099256815248934,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Grittiness,0.19532128822339703,0.0011532321235204215,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Nasality,0.18253198486538902,0.0005749040273257645,8
+paper-v1-new-category-vocals,Support mean,128,Vocal Accompaniment,0.2363780669595116,0.0012274588289115877,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Register,0.17274002437037525,0.0016043098782727592,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Timbre Thin to Full,0.1366168436511656,0.0025201297626163363,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Breathiness,0.19291420923026092,0.001197200227424277,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Smoothness,0.19401423928583736,0.0008355929578775152,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Grittiness,0.19529300799551894,0.0013570340748351143,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Nasality,0.18266500889808707,0.0009386662632129065,8
+paper-v1-new-category-vocals,CLAP regression,128,Vocal Accompaniment,0.23345531043091017,0.0020213646850846855,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Register,0.1547844622074277,0.0027211397841048163,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Timbre Thin to Full,0.12683464624824248,0.0024325639248777365,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Breathiness,0.18440423796793534,0.0022998173413122033,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Smoothness,0.1798085639646841,0.0026057881299293255,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Grittiness,0.18163548810362523,0.002049564410905914,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Nasality,0.1774801994435667,0.001254848918083555,8
+paper-v1-new-category-vocals,CLAP head,128,Vocal Accompaniment,0.221033862570638,0.0019751281187497046,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Register,0.1592363955200575,0.002166961050435345,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Timbre Thin to Full,0.13047675088389823,0.001372382711028773,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Breathiness,0.18712449434481493,0.0017247215559057917,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Smoothness,0.1813551336248203,0.002641157604756983,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Grittiness,0.1831737639953244,0.0027709715874449465,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Nasality,0.17772232377536035,0.002193108198304612,8
+paper-v1-new-category-vocals,CNN head,128,Vocal Accompaniment,0.2257931657578758,0.002020218067848972,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Register,0.15870608996549773,0.0023929088757961826,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Timbre Thin to Full,0.12955438205384542,0.0014506941693968347,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Breathiness,0.18630603975798077,0.0014609177289172802,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Smoothness,0.18140540531091362,0.002391521267919556,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Grittiness,0.18237642046845493,0.003092648085496828,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Nasality,0.17679020388262212,0.0015520183564806088,8
+paper-v1-new-category-vocals,CNN deep,128,Vocal Accompaniment,0.22440915841075001,0.002145984581912026,8
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Register,0.1774041602604809,,1
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Timbre Thin to Full,0.1642474917932807,,1
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Breathiness,0.2310613587695327,,1
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Smoothness,0.2315043283646564,,1
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Grittiness,0.1980729977221567,,1
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Nasality,0.2686290365561348,,1
+paper-v1-new-category-vocals,CLAP zero-shot,0,Vocal Accompaniment,0.2721949171130001,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Register,0.1715109926992897,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Timbre Thin to Full,0.1515926554356932,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Breathiness,0.2666014198690902,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Smoothness,0.1918333626963315,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Grittiness,0.1782154134123272,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Nasality,0.1922883503986316,,1
+paper-v1-new-category-vocals,MF zero-shot,0,Vocal Accompaniment,0.3090710652310338,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Register,0.1544353207709558,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Timbre Thin to Full,0.1270096816768314,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Breathiness,0.180962226873453,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Smoothness,0.1774270548240843,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Grittiness,0.1788472072548138,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Nasality,0.1716648876115046,,1
+paper-v1-new-category-vocals,Fully supervised CNN,0,Vocal Accompaniment,0.2220609938796304,,1
+paper-v1-mixed-one-per-category,Support mean,8,Vocal Breathiness,0.2038572342750889,0.01032057438638141,8
+paper-v1-mixed-one-per-category,Support mean,8,Harmonic Sophistication,0.11030157114940205,0.003638670490862701,8
+paper-v1-mixed-one-per-category,Support mean,8,Syncopation Low to High,0.13919540887707602,0.00875360112053457,8
+paper-v1-mixed-one-per-category,Support mean,8,Electric Guitar Distortion,0.26615278837796597,0.014537458329094302,8
+paper-v1-mixed-one-per-category,Support mean,8,Explicit Lyrics,0.30796111860862896,0.05261521046771104,8
+paper-v1-mixed-one-per-category,Support mean,8,Synthetic Sonority,0.365030026319369,0.03349598272859201,8
+paper-v1-mixed-one-per-category,Support mean,8,Focus on Riffs,0.28286524573971983,0.022554421442744887,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Vocal Breathiness,0.20692145063870854,0.015009309596743646,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Harmonic Sophistication,0.11251116751526162,0.0045219957817746485,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Syncopation Low to High,0.1450165875705972,0.011288555783389786,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Electric Guitar Distortion,0.29024215439510487,0.03833752599379645,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Explicit Lyrics,0.30087352343926743,0.049580358116296276,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Synthetic Sonority,0.3181307246374131,0.046555934843474915,8
+paper-v1-mixed-one-per-category,CLAP regression,8,Focus on Riffs,0.2907200371936934,0.025308242841223984,8
+paper-v1-mixed-one-per-category,CLAP head,8,Vocal Breathiness,0.1967451676369799,0.008001954609464379,8
+paper-v1-mixed-one-per-category,CLAP head,8,Harmonic Sophistication,0.10920447015315432,0.005194184297666042,8
+paper-v1-mixed-one-per-category,CLAP head,8,Syncopation Low to High,0.1348764509400613,0.009701134666730712,8
+paper-v1-mixed-one-per-category,CLAP head,8,Electric Guitar Distortion,0.252213351596285,0.01923598453755387,8
+paper-v1-mixed-one-per-category,CLAP head,8,Explicit Lyrics,0.2738088313128239,0.05478444794844887,8
+paper-v1-mixed-one-per-category,CLAP head,8,Synthetic Sonority,0.31023997706318296,0.04683297227618002,8
+paper-v1-mixed-one-per-category,CLAP head,8,Focus on Riffs,0.28320514790667234,0.023961858939072666,8
+paper-v1-mixed-one-per-category,CNN head,8,Vocal Breathiness,0.2004727158067986,0.011298090578411373,8
+paper-v1-mixed-one-per-category,CNN head,8,Harmonic Sophistication,0.1136909704366241,0.006349435612812406,8
+paper-v1-mixed-one-per-category,CNN head,8,Syncopation Low to High,0.13406099704102936,0.006156389012699191,8
+paper-v1-mixed-one-per-category,CNN head,8,Electric Guitar Distortion,0.24575724949152597,0.02354036016183753,8
+paper-v1-mixed-one-per-category,CNN head,8,Explicit Lyrics,0.25509722810891344,0.04992185278382864,8
+paper-v1-mixed-one-per-category,CNN head,8,Synthetic Sonority,0.24242420858677213,0.05944666933825363,8
+paper-v1-mixed-one-per-category,CNN head,8,Focus on Riffs,0.2812567476025438,0.023488315660638165,8
+paper-v1-mixed-one-per-category,CNN deep,8,Vocal Breathiness,0.19648657366343725,0.008335985457874262,8
+paper-v1-mixed-one-per-category,CNN deep,8,Harmonic Sophistication,0.1142414502395693,0.007238092303810371,8
+paper-v1-mixed-one-per-category,CNN deep,8,Syncopation Low to High,0.13234505864493473,0.007514242861507137,8
+paper-v1-mixed-one-per-category,CNN deep,8,Electric Guitar Distortion,0.2507506883381244,0.020076149600777186,8
+paper-v1-mixed-one-per-category,CNN deep,8,Explicit Lyrics,0.2596384582725821,0.04744886985826494,8
+paper-v1-mixed-one-per-category,CNN deep,8,Synthetic Sonority,0.2755494532840066,0.05283775554836363,8
+paper-v1-mixed-one-per-category,CNN deep,8,Focus on Riffs,0.28073281335529887,0.022156184434070657,8
+paper-v1-mixed-one-per-category,Support mean,32,Vocal Breathiness,0.20008268077799085,0.0030611800151418107,8
+paper-v1-mixed-one-per-category,Support mean,32,Harmonic Sophistication,0.10815445609099755,0.0010089083442519652,8
+paper-v1-mixed-one-per-category,Support mean,32,Syncopation Low to High,0.13385802048502016,0.0031042114793909765,8
+paper-v1-mixed-one-per-category,Support mean,32,Electric Guitar Distortion,0.258863818022792,0.005528932307451683,8
+paper-v1-mixed-one-per-category,Support mean,32,Explicit Lyrics,0.2831288377915333,0.005894619940157438,8
+paper-v1-mixed-one-per-category,Support mean,32,Synthetic Sonority,0.3398731665405523,0.003975228435060588,8
+paper-v1-mixed-one-per-category,Support mean,32,Focus on Riffs,0.2610667962103761,0.0028661568640061244,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Vocal Breathiness,0.1979802413571242,0.004902650089534908,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Harmonic Sophistication,0.10955833414831487,0.003298978825297518,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Syncopation Low to High,0.1342138513559225,0.003922447842769317,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Electric Guitar Distortion,0.26417074714870015,0.017669925644121932,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Explicit Lyrics,0.26895450991246317,0.011604912107157571,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Synthetic Sonority,0.29251505113454046,0.006901122445832514,8
+paper-v1-mixed-one-per-category,CLAP regression,32,Focus on Riffs,0.2615472255882564,0.003976365230946498,8
+paper-v1-mixed-one-per-category,CLAP head,32,Vocal Breathiness,0.19461248738560533,0.007084366196394867,8
+paper-v1-mixed-one-per-category,CLAP head,32,Harmonic Sophistication,0.1091065731319788,0.0028517307813216712,8
+paper-v1-mixed-one-per-category,CLAP head,32,Syncopation Low to High,0.12618475124930217,0.004865305370064389,8
+paper-v1-mixed-one-per-category,CLAP head,32,Electric Guitar Distortion,0.20906459796370433,0.010823247758704566,8
+paper-v1-mixed-one-per-category,CLAP head,32,Explicit Lyrics,0.19535661701635876,0.013712424331315507,8
+paper-v1-mixed-one-per-category,CLAP head,32,Synthetic Sonority,0.2156747922956626,0.00665578585836408,8
+paper-v1-mixed-one-per-category,CLAP head,32,Focus on Riffs,0.2670672843400988,0.00668675506374964,8
+paper-v1-mixed-one-per-category,CNN head,32,Vocal Breathiness,0.19172371969047727,0.003500426028884585,8
+paper-v1-mixed-one-per-category,CNN head,32,Harmonic Sophistication,0.10732783972832423,0.0026769609268140907,8
+paper-v1-mixed-one-per-category,CNN head,32,Syncopation Low to High,0.12462668059219396,0.0038571855475582075,8
+paper-v1-mixed-one-per-category,CNN head,32,Electric Guitar Distortion,0.22166008193997405,0.009708022910106386,8
+paper-v1-mixed-one-per-category,CNN head,32,Explicit Lyrics,0.20944674878179817,0.017834124437604692,8
+paper-v1-mixed-one-per-category,CNN head,32,Synthetic Sonority,0.20074437281026292,0.006409488341950155,8
+paper-v1-mixed-one-per-category,CNN head,32,Focus on Riffs,0.2598644960888618,0.003602687771011287,8
+paper-v1-mixed-one-per-category,CNN deep,32,Vocal Breathiness,0.19192861879266454,0.0041418102164898375,8
+paper-v1-mixed-one-per-category,CNN deep,32,Harmonic Sophistication,0.10789148960924871,0.0038614142614669545,8
+paper-v1-mixed-one-per-category,CNN deep,32,Syncopation Low to High,0.12430196307433597,0.003828900075659961,8
+paper-v1-mixed-one-per-category,CNN deep,32,Electric Guitar Distortion,0.21356480287901067,0.009213621950617356,8
+paper-v1-mixed-one-per-category,CNN deep,32,Explicit Lyrics,0.1970905475464544,0.017089394341401415,8
+paper-v1-mixed-one-per-category,CNN deep,32,Synthetic Sonority,0.18802010194423513,0.006774717873891304,8
+paper-v1-mixed-one-per-category,CNN deep,32,Focus on Riffs,0.26029507658375794,0.005492857040465689,8
+paper-v1-mixed-one-per-category,Support mean,128,Vocal Breathiness,0.1969184667578965,0.0005423490598426152,8
+paper-v1-mixed-one-per-category,Support mean,128,Harmonic Sophistication,0.10737533527801282,0.000668760196860698,8
+paper-v1-mixed-one-per-category,Support mean,128,Syncopation Low to High,0.13241064500607522,0.00044117523356212594,8
+paper-v1-mixed-one-per-category,Support mean,128,Electric Guitar Distortion,0.2563011425063294,0.0016556593181054396,8
+paper-v1-mixed-one-per-category,Support mean,128,Explicit Lyrics,0.2780937298546571,0.000580557610182638,8
+paper-v1-mixed-one-per-category,Support mean,128,Synthetic Sonority,0.3367112326283287,0.0013863741467874634,8
+paper-v1-mixed-one-per-category,Support mean,128,Focus on Riffs,0.25942949718333497,0.0006516713317503325,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Vocal Breathiness,0.19291420923026092,0.001197200227424277,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Harmonic Sophistication,0.1071110536836863,0.0007919844939313046,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Syncopation Low to High,0.13117765061316328,0.0007341286697012944,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Electric Guitar Distortion,0.2542763481549446,0.005381647027714046,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Explicit Lyrics,0.25519426940876416,0.0025666399587137884,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Synthetic Sonority,0.28747497709929154,0.0016193606342038802,8
+paper-v1-mixed-one-per-category,CLAP regression,128,Focus on Riffs,0.25819960482230175,0.0016048919031833723,8
+paper-v1-mixed-one-per-category,CLAP head,128,Vocal Breathiness,0.18440423796793534,0.0022998173413122033,8
+paper-v1-mixed-one-per-category,CLAP head,128,Harmonic Sophistication,0.10402775092338785,0.0010668676434300486,8
+paper-v1-mixed-one-per-category,CLAP head,128,Syncopation Low to High,0.12196876643268387,0.0011999010240954819,8
+paper-v1-mixed-one-per-category,CLAP head,128,Electric Guitar Distortion,0.20015525700233244,0.007714849327231533,8
+paper-v1-mixed-one-per-category,CLAP head,128,Explicit Lyrics,0.17751146963510517,0.0033562622889510814,8
+paper-v1-mixed-one-per-category,CLAP head,128,Synthetic Sonority,0.20337387645348098,0.0037433719464534,8
+paper-v1-mixed-one-per-category,CLAP head,128,Focus on Riffs,0.2473578907520685,0.0037087412563641944,8
+paper-v1-mixed-one-per-category,CNN head,128,Vocal Breathiness,0.186528644208897,0.00156798466824798,8
+paper-v1-mixed-one-per-category,CNN head,128,Harmonic Sophistication,0.10435657506469596,0.00124352625233136,8
+paper-v1-mixed-one-per-category,CNN head,128,Syncopation Low to High,0.12182996985078864,0.001625816947826734,8
+paper-v1-mixed-one-per-category,CNN head,128,Electric Guitar Distortion,0.19583647872545246,0.005612679920280641,8
+paper-v1-mixed-one-per-category,CNN head,128,Explicit Lyrics,0.16858682907999273,0.004589632060950684,8
+paper-v1-mixed-one-per-category,CNN head,128,Synthetic Sonority,0.17663398286705842,0.0013367860096474833,8
+paper-v1-mixed-one-per-category,CNN head,128,Focus on Riffs,0.24466200967410784,0.0028577013000476723,8
+paper-v1-mixed-one-per-category,CNN deep,128,Vocal Breathiness,0.18540785017561517,0.0017157525812463983,8
+paper-v1-mixed-one-per-category,CNN deep,128,Harmonic Sophistication,0.10406392139961228,0.0010631839812072913,8
+paper-v1-mixed-one-per-category,CNN deep,128,Syncopation Low to High,0.1213440618311959,0.0016170163297085393,8
+paper-v1-mixed-one-per-category,CNN deep,128,Electric Guitar Distortion,0.1957758586838812,0.00667120402111882,8
+paper-v1-mixed-one-per-category,CNN deep,128,Explicit Lyrics,0.16684079391309134,0.004809685337679334,8
+paper-v1-mixed-one-per-category,CNN deep,128,Synthetic Sonority,0.17901797076432757,0.0020159053482065306,8
+paper-v1-mixed-one-per-category,CNN deep,128,Focus on Riffs,0.24216269046862401,0.0026729778477527642,8
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Vocal Breathiness,0.2310613587695327,,1
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Harmonic Sophistication,0.1361501334771932,,1
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Syncopation Low to High,0.252868904205182,,1
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Electric Guitar Distortion,0.2842710979827501,,1
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Explicit Lyrics,0.2722770563687532,,1
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Synthetic Sonority,0.3704525017345497,,1
+paper-v1-mixed-one-per-category,CLAP zero-shot,0,Focus on Riffs,0.2777587002069753,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Vocal Breathiness,0.2666014198690902,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Harmonic Sophistication,0.1358584412668324,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Syncopation Low to High,0.1459513112165039,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Electric Guitar Distortion,0.3587449587430102,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Explicit Lyrics,0.2297149897343568,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Synthetic Sonority,0.3778960582110444,,1
+paper-v1-mixed-one-per-category,MF zero-shot,0,Focus on Riffs,0.2518518187347318,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Vocal Breathiness,0.180962226873453,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Harmonic Sophistication,0.1016859177378708,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Syncopation Low to High,0.1188216134505797,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Electric Guitar Distortion,0.1907059358771315,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Explicit Lyrics,0.1635412592468715,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Synthetic Sonority,0.1786470626629276,,1
+paper-v1-mixed-one-per-category,Fully supervised CNN,0,Focus on Riffs,0.2334613652694914,,1
