@@ -107,6 +107,7 @@ The fully supervised CNN uses all training labels for all 58 attributes.
 The figure uses the probability method for Music Flamingo. Direct numeric predictions are also available through the model guide.
 
 The [result files](results/paper/) contain the figure values and results for each support set.
+They also include RMSE per target attribute (`per_attribute.csv`) and the distribution of test ratings for each attribute (`target_distributions.csv`).
 The [audio-overlap analysis](docs/audio-overlap.md) examines whether test songs appear in the models' training sources.
 The [setup checks](docs/verification.md) cover scoring, audio handling and model predictions.
 

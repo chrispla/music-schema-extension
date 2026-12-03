@@ -40,6 +40,12 @@
     "benchmark_draws.csv": {
       "source_sha256": "399be74f47a8eb4ae5c15f9981ed7ef89950fb3f3683ab7ecb6f5d23d418ecca",
       "export_sha256": "0b1a063f9418d378d61c1a1de6d069c28bdc046670d615f0eab1909d388e2103"
+    },
+    "per_attribute.csv": {
+      "export_sha256": "5afef08631f1dcdea8143e92e4542fe87d3d80fdd64138ada435e0deb36062be"
+    },
+    "target_distributions.csv": {
+      "export_sha256": "038d2ecc4bb03e62a5c687a1514ee440a54ef46e0bec34c7e225af02ee32aad2"
     }
   },
   "benchmark_error_bars": "sample SD over eight paired nested support draws",

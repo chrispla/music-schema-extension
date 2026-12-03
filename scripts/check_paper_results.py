@@ -65,6 +65,27 @@ def main():
         assert len(values) == 8 and row["draws"] == "8"
         assert abs(statistics.mean(values) - float(row["rmse"])) < 1e-9
         assert abs(statistics.stdev(values) - float(row["sd"])) < 1e-9
+    targets = {
+        s["scenario_id"]: s["target_attributes"]
+        for s in json.loads((root / "configs/paper/scenarios.json").read_text())[
+            "scenarios"
+        ]
+    }
+    per_attribute = read("per_attribute.csv")
+    for row in benchmark:
+        cell = [
+            r
+            for r in per_attribute
+            if all(r[k] == row[k] for k in ("scenario", "method", "budget", "draws"))
+        ]
+        assert [r["attribute"] for r in cell] == targets[row["scenario"]]
+        assert (
+            abs(statistics.mean(float(r["rmse"]) for r in cell) - float(row["rmse"]))
+            < 1e-6
+        )
+    assert len(per_attribute) == 7 * len(benchmark)
+    for row in read("target_distributions.csv"):
+        assert sum(int(v) for k, v in row.items() if k.startswith("count_")) == 4183
     with (results / "audio_overlap_comparisons.csv").open(newline="") as stream:
         rows = [
             r
